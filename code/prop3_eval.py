@@ -36,7 +36,7 @@ for rc in (0.2, 0.4, 0.8):
             infeasible_all = False
             target = (ASTAR - (1 - er) * Ainf) / er
             idx = np.flatnonzero(Acur >= target)
-            tc = (int(idx[0]) if len(idx) else T) - Tr
+            tc = (int(idx[0]) if len(idx) else T) - 1 - Tr   # last issue time whose A(t_c + T_rho) is still below the target
             best = tc if best is None or tc > best else best
         L = None if best is None else best - t0 - 10      # latency budget after the median decision delay of 10 min
         out["cells"].append(dict(r_c=rc, eps=eps, eps_bar=acc, infeasible=infeasible_all,

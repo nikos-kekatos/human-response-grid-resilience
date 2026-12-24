@@ -37,7 +37,7 @@ for rc in (0.2, 0.4, 0.8):
             if resid < ASTAR:
                 target = (ASTAR - resid) / er
                 idx = np.flatnonzero(Acur >= target)
-                tc = (int(idx[0]) if len(idx) else T) - Tr
+                tc = (int(idx[0]) if len(idx) else T) - 1 - Tr   # last issue time whose A(t_c + T_rho) is still below the target
                 if best is None or tc > best:
                     best, best_T = tc, Tr
             per_T.append(dict(T_rho=Tr, rho=rho, eps_rho=er, residual=float(resid),

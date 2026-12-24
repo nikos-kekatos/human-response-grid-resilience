@@ -878,8 +878,8 @@ AND rule false alarms (of 60): normal 0, herding 0, chatter 0, chatter_strong 0
    "eps": 0.9,
    "eps_bar": 0.9265093376067688,
    "infeasible": false,
-   "tc_star_after_t0": 0,
-   "latency_budget": -10
+   "tc_star_after_t0": -1,
+   "latency_budget": -11
   }
  ]
 }

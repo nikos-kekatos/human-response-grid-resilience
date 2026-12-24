@@ -12,7 +12,7 @@ Probabilities are estimated by statistical model checking with Wilson intervals.
 
 | Folder | Content |
 |---|---|
-| `code/` | Simulator (`cpss.py`, `grid.py`, `common.py`), one script per experiment (`e1_*` to `e6_*`), mean-field checks (`prop3_eval.py`, `prop3_table.py`, `prop4_eval.py`, `acting_share.py`, `e3_mf_pred.py`, `mf_validation_table.py`, `mf_common_configs.py`), incremental and weighted analyses (`e4_increment.py`, `e6_weighted.py`), robustness analyses (`robust*.py`), summary and figures |
+| `code/` | Simulator (`cpss.py`, `grid.py`, `common.py`), one script per experiment (`e1_*` to `e6_*`), mean-field checks (`prop3_eval.py`, `prop3_table.py`, `prop4_eval.py`, `acting_share.py`, `e3_mf_pred.py`, `mf_validation_table.py`, `mf_common_configs.py`), incremental and weighted analyses (`e4_increment.py`, `e6_weighted.py`), robustness analyses (`robust*.py`), summary and figures (`figures.py` for PDF plots, `figures_tikz.py` for the pgfplots sources) |
 | `data/` | Input data and their sources (`data/README.md`) |
 | `results/` | Every results file that the paper cites; `RESULTS.md` (calibration, E1) and `RESULTS_E2_E6.md` (E2 to E6 and the robustness analyses) |
 
