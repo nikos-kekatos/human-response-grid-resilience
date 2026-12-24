@@ -1,0 +1,6 @@
+figures/
+data/ieee_eulv/profiles/
+data/ieee_eulv/*.zip
+__pycache__/
+*.pyc
+results/logs/

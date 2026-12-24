@@ -1,0 +1,1 @@
+violating runs 2400; mean P(lead > decision delay) 0.655

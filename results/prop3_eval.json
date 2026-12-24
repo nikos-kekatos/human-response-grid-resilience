@@ -1,0 +1,80 @@
+{
+ "a_star": 0.085,
+ "A_inf": 0.34265511354073774,
+ "pi_eff": 0.40338922917906755,
+ "kbar": 11.857777777777779,
+ "cells": [
+  {
+   "r_c": 0.2,
+   "eps": 0.3,
+   "eps_bar": 0.33,
+   "infeasible": true,
+   "tc_star_after_t0": null,
+   "latency_budget": null
+  },
+  {
+   "r_c": 0.2,
+   "eps": 0.6,
+   "eps_bar": 0.66,
+   "infeasible": true,
+   "tc_star_after_t0": null,
+   "latency_budget": null
+  },
+  {
+   "r_c": 0.2,
+   "eps": 0.9,
+   "eps_bar": 0.9900000000000001,
+   "infeasible": true,
+   "tc_star_after_t0": null,
+   "latency_budget": null
+  },
+  {
+   "r_c": 0.4,
+   "eps": 0.3,
+   "eps_bar": 0.33,
+   "infeasible": true,
+   "tc_star_after_t0": null,
+   "latency_budget": null
+  },
+  {
+   "r_c": 0.4,
+   "eps": 0.6,
+   "eps_bar": 0.66,
+   "infeasible": true,
+   "tc_star_after_t0": null,
+   "latency_budget": null
+  },
+  {
+   "r_c": 0.4,
+   "eps": 0.9,
+   "eps_bar": 0.9900000000000001,
+   "infeasible": true,
+   "tc_star_after_t0": null,
+   "latency_budget": null
+  },
+  {
+   "r_c": 0.8,
+   "eps": 0.3,
+   "eps_bar": 0.33,
+   "infeasible": true,
+   "tc_star_after_t0": null,
+   "latency_budget": null
+  },
+  {
+   "r_c": 0.8,
+   "eps": 0.6,
+   "eps_bar": 0.66,
+   "infeasible": true,
+   "tc_star_after_t0": null,
+   "latency_budget": null
+  },
+  {
+   "r_c": 0.8,
+   "eps": 0.9,
+   "eps_bar": 0.9900000000000001,
+   "infeasible": false,
+   "tc_star_after_t0": 6,
+   "latency_budget": -4
+  }
+ ]
+}

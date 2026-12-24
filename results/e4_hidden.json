@@ -1,0 +1,1521 @@
+{
+ "theft": [
+  {
+   "where": "all",
+   "share": 0.0,
+   "noevent": {
+    "n": 100,
+    "k": 0,
+    "p": [
+     0.0,
+     0.0,
+     0.03699480747600191
+    ],
+    "tv_med": null,
+    "vmin_med": 0.9559062484088849,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "info_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "volt": {
+      "lead_med": null,
+      "miss": 0
+     }
+    }
+   },
+   "event": {
+    "n": 100,
+    "k": 100,
+    "p": [
+     1.0,
+     0.9630051925239981,
+     0.9999999999999999
+    ],
+    "tv_med": 49.0,
+    "vmin_med": 0.9423317075777934,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": 22.0,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": -9.0,
+      "miss": 62
+     },
+     "info_m1.00": {
+      "lead_med": 44.0,
+      "miss": 11
+     },
+     "volt": {
+      "lead_med": 15.0,
+      "miss": 0
+     }
+    }
+   },
+   "kstar_true": 0.18477825622539967,
+   "kstar_obs": 0.18477825622539967
+  },
+  {
+   "where": "all",
+   "share": 0.05,
+   "noevent": {
+    "n": 100,
+    "k": 0,
+    "p": [
+     0.0,
+     0.0,
+     0.03699480747600191
+    ],
+    "tv_med": null,
+    "vmin_med": 0.9549975721523176,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "info_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "volt": {
+      "lead_med": null,
+      "miss": 0
+     }
+    }
+   },
+   "event": {
+    "n": 100,
+    "k": 100,
+    "p": [
+     1.0,
+     0.9630051925239981,
+     0.9999999999999999
+    ],
+    "tv_med": 47.0,
+    "vmin_med": 0.9415314602455571,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": 21.0,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": -11.5,
+      "miss": 66
+     },
+     "info_m1.00": {
+      "lead_med": 40.0,
+      "miss": 5
+     },
+     "volt": {
+      "lead_med": 14.5,
+      "miss": 0
+     }
+    }
+   },
+   "kstar_true": 0.15993125084787607,
+   "kstar_obs": 0.18477825622539967
+  },
+  {
+   "where": "all",
+   "share": 0.1,
+   "noevent": {
+    "n": 100,
+    "k": 0,
+    "p": [
+     0.0,
+     0.0,
+     0.03699480747600191
+    ],
+    "tv_med": null,
+    "vmin_med": 0.9541372919258053,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "info_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "volt": {
+      "lead_med": null,
+      "miss": 0
+     }
+    }
+   },
+   "event": {
+    "n": 100,
+    "k": 100,
+    "p": [
+     1.0,
+     0.9630051925239981,
+     0.9999999999999999
+    ],
+    "tv_med": 45.0,
+    "vmin_med": 0.9403990150877313,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": 21.0,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": -14.0,
+      "miss": 66
+     },
+     "info_m1.00": {
+      "lead_med": 38.5,
+      "miss": 6
+     },
+     "volt": {
+      "lead_med": 15.0,
+      "miss": 0
+     }
+    }
+   },
+   "kstar_true": 0.13675938255619258,
+   "kstar_obs": 0.18477825622539967
+  },
+  {
+   "where": "all",
+   "share": 0.2,
+   "noevent": {
+    "n": 100,
+    "k": 9,
+    "p": [
+     0.09,
+     0.04807199516388488,
+     0.16226374696643667
+    ],
+    "tv_med": 481.0,
+    "vmin_med": 0.9522442691436255,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": 18.0,
+      "miss": 1
+     },
+     "ami_m1.00": {
+      "lead_med": -224.5,
+      "miss": 7
+     },
+     "info_m1.00": {
+      "lead_med": null,
+      "miss": 9
+     },
+     "volt": {
+      "lead_med": 15.0,
+      "miss": 0
+     }
+    }
+   },
+   "event": {
+    "n": 100,
+    "k": 100,
+    "p": [
+     1.0,
+     0.9630051925239981,
+     0.9999999999999999
+    ],
+    "tv_med": 39.5,
+    "vmin_med": 0.9387637418986046,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": 22.0,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": -21.0,
+      "miss": 68
+     },
+     "info_m1.00": {
+      "lead_med": 32.0,
+      "miss": 8
+     },
+     "volt": {
+      "lead_med": 13.5,
+      "miss": 0
+     }
+    }
+   },
+   "kstar_true": 0.08418145484756678,
+   "kstar_obs": 0.18477825622539967
+  },
+  {
+   "where": "end",
+   "share": 0.05,
+   "noevent": {
+    "n": 100,
+    "k": 0,
+    "p": [
+     0.0,
+     0.0,
+     0.03699480747600191
+    ],
+    "tv_med": null,
+    "vmin_med": 0.9541586770924995,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "info_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "volt": {
+      "lead_med": null,
+      "miss": 0
+     }
+    }
+   },
+   "event": {
+    "n": 100,
+    "k": 100,
+    "p": [
+     1.0,
+     0.9630051925239981,
+     0.9999999999999999
+    ],
+    "tv_med": 44.5,
+    "vmin_med": 0.9405093977774475,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": 18.0,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": -14.5,
+      "miss": 66
+     },
+     "info_m1.00": {
+      "lead_med": 37.0,
+      "miss": 5
+     },
+     "volt": {
+      "lead_med": 14.5,
+      "miss": 0
+     }
+    }
+   },
+   "kstar_true": 0.13484966999385506,
+   "kstar_obs": 0.18477825622539967
+  },
+  {
+   "where": "end",
+   "share": 0.1,
+   "noevent": {
+    "n": 100,
+    "k": 11,
+    "p": [
+     0.11,
+     0.06254131955225126,
+     0.18631463027903022
+    ],
+    "tv_med": 482.0,
+    "vmin_med": 0.9519500268677836,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": 170.0,
+      "miss": 8
+     },
+     "ami_m1.00": {
+      "lead_med": -55.0,
+      "miss": 6
+     },
+     "info_m1.00": {
+      "lead_med": null,
+      "miss": 11
+     },
+     "volt": {
+      "lead_med": 16.0,
+      "miss": 0
+     }
+    }
+   },
+   "event": {
+    "n": 100,
+    "k": 100,
+    "p": [
+     1.0,
+     0.9630051925239981,
+     0.9999999999999999
+    ],
+    "tv_med": 39.0,
+    "vmin_med": 0.9386082606703235,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": 15.0,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": -20.0,
+      "miss": 66
+     },
+     "info_m1.00": {
+      "lead_med": 31.0,
+      "miss": 6
+     },
+     "volt": {
+      "lead_med": 14.0,
+      "miss": 0
+     }
+    }
+   },
+   "kstar_true": 0.08796147152315825,
+   "kstar_obs": 0.18477825622539967
+  },
+  {
+   "where": "end",
+   "share": 0.2,
+   "noevent": {
+    "n": 100,
+    "k": 94,
+    "p": [
+     0.94,
+     0.8752303146877748,
+     0.9722142547333433
+    ],
+    "tv_med": 480.0,
+    "vmin_med": 0.947521065205186,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": -7.0,
+      "miss": 64
+     },
+     "ami_m1.00": {
+      "lead_med": -228.0,
+      "miss": 65
+     },
+     "info_m1.00": {
+      "lead_med": null,
+      "miss": 94
+     },
+     "volt": {
+      "lead_med": 30.0,
+      "miss": 0
+     }
+    }
+   },
+   "event": {
+    "n": 100,
+    "k": 100,
+    "p": [
+     1.0,
+     0.9630051925239981,
+     0.9999999999999999
+    ],
+    "tv_med": 27.0,
+    "vmin_med": 0.9345648038647608,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": 9.0,
+      "miss": 2
+     },
+     "ami_m1.00": {
+      "lead_med": -32.0,
+      "miss": 69
+     },
+     "info_m1.00": {
+      "lead_med": 20.0,
+      "miss": 8
+     },
+     "volt": {
+      "lead_med": 13.0,
+      "miss": 0
+     }
+    }
+   },
+   "kstar_true": 0.00515059643657878,
+   "kstar_obs": 0.18477825622539967
+  },
+  {
+   "where": "near",
+   "share": 0.05,
+   "noevent": {
+    "n": 100,
+    "k": 0,
+    "p": [
+     0.0,
+     0.0,
+     0.03699480747600191
+    ],
+    "tv_med": null,
+    "vmin_med": 0.9557348081328138,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "info_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "volt": {
+      "lead_med": null,
+      "miss": 0
+     }
+    }
+   },
+   "event": {
+    "n": 100,
+    "k": 100,
+    "p": [
+     1.0,
+     0.9630051925239981,
+     0.9999999999999999
+    ],
+    "tv_med": 49.0,
+    "vmin_med": 0.9423244484621789,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": 23.5,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": -10.0,
+      "miss": 64
+     },
+     "info_m1.00": {
+      "lead_med": 42.0,
+      "miss": 5
+     },
+     "volt": {
+      "lead_med": 15.0,
+      "miss": 0
+     }
+    }
+   },
+   "kstar_true": 0.18056182889267802,
+   "kstar_obs": 0.18477825622539967
+  },
+  {
+   "where": "near",
+   "share": 0.1,
+   "noevent": {
+    "n": 100,
+    "k": 0,
+    "p": [
+     0.0,
+     0.0,
+     0.03699480747600191
+    ],
+    "tv_med": null,
+    "vmin_med": 0.955600466200577,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "info_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "volt": {
+      "lead_med": null,
+      "miss": 0
+     }
+    }
+   },
+   "event": {
+    "n": 100,
+    "k": 100,
+    "p": [
+     1.0,
+     0.9630051925239981,
+     0.9999999999999999
+    ],
+    "tv_med": 48.0,
+    "vmin_med": 0.9420249949855395,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": 25.0,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": -11.0,
+      "miss": 60
+     },
+     "info_m1.00": {
+      "lead_med": 41.0,
+      "miss": 6
+     },
+     "volt": {
+      "lead_med": 15.0,
+      "miss": 0
+     }
+    }
+   },
+   "kstar_true": 0.17645329551305622,
+   "kstar_obs": 0.18477825622539967
+  },
+  {
+   "where": "near",
+   "share": 0.2,
+   "noevent": {
+    "n": 100,
+    "k": 0,
+    "p": [
+     0.0,
+     0.0,
+     0.03699480747600191
+    ],
+    "tv_med": null,
+    "vmin_med": 0.9553053134991897,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "info_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "volt": {
+      "lead_med": null,
+      "miss": 0
+     }
+    }
+   },
+   "event": {
+    "n": 100,
+    "k": 100,
+    "p": [
+     1.0,
+     0.9630051925239981,
+     0.9999999999999999
+    ],
+    "tv_med": 47.0,
+    "vmin_med": 0.9418785792264857,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": 30.5,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": -13.5,
+      "miss": 64
+     },
+     "info_m1.00": {
+      "lead_med": 40.0,
+      "miss": 8
+     },
+     "volt": {
+      "lead_med": 15.0,
+      "miss": 0
+     }
+    }
+   },
+   "kstar_true": 0.16704652446787804,
+   "kstar_obs": 0.18477825622539967
+  }
+ ],
+ "override": [
+  {
+   "pv_share": 0.2,
+   "share": 0.0,
+   "noevent": {
+    "n": 100,
+    "k": 0,
+    "p": [
+     0.0,
+     0.0,
+     0.03699480747600191
+    ],
+    "tv_med": null,
+    "vmin_med": 0.9555807858794454,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "info_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "volt": {
+      "lead_med": null,
+      "miss": 0
+     }
+    }
+   },
+   "event": {
+    "n": 100,
+    "k": 100,
+    "p": [
+     1.0,
+     0.9630051925239981,
+     0.9999999999999999
+    ],
+    "tv_med": 49.0,
+    "vmin_med": 0.9422212391921849,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": 21.0,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": -10.5,
+      "miss": 62
+     },
+     "info_m1.00": {
+      "lead_med": 42.0,
+      "miss": 7
+     },
+     "volt": {
+      "lead_med": 16.0,
+      "miss": 0
+     }
+    }
+   },
+   "export_vmax_med": 1.0096810588454428,
+   "export_over": [
+    0.0,
+    0.0,
+    0.03699480747600191
+   ],
+   "export_over_min": 0.0
+  },
+  {
+   "pv_share": 0.2,
+   "share": 0.15,
+   "noevent": {
+    "n": 100,
+    "k": 0,
+    "p": [
+     0.0,
+     0.0,
+     0.03699480747600191
+    ],
+    "tv_med": null,
+    "vmin_med": 0.954956182724813,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "info_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "volt": {
+      "lead_med": null,
+      "miss": 0
+     }
+    }
+   },
+   "event": {
+    "n": 100,
+    "k": 100,
+    "p": [
+     1.0,
+     0.9630051925239981,
+     0.9999999999999999
+    ],
+    "tv_med": 46.0,
+    "vmin_med": 0.9413128043891328,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": 19.0,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": -13.5,
+      "miss": 66
+     },
+     "info_m1.00": {
+      "lead_med": 40.0,
+      "miss": 7
+     },
+     "volt": {
+      "lead_med": 15.0,
+      "miss": 0
+     }
+    }
+   },
+   "export_vmax_med": 1.0096810588454428,
+   "export_over": [
+    0.0,
+    0.0,
+    0.03699480747600191
+   ],
+   "export_over_min": 0.0
+  },
+  {
+   "pv_share": 0.2,
+   "share": 0.3,
+   "noevent": {
+    "n": 100,
+    "k": 2,
+    "p": [
+     0.02,
+     0.005501852234968185,
+     0.07001316294199365
+    ],
+    "tv_med": 486.5,
+    "vmin_med": 0.9544415586951227,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": null,
+      "miss": 2
+     },
+     "ami_m1.00": {
+      "lead_med": -158.5,
+      "miss": 1
+     },
+     "info_m1.00": {
+      "lead_med": null,
+      "miss": 2
+     },
+     "volt": {
+      "lead_med": 19.5,
+      "miss": 0
+     }
+    }
+   },
+   "event": {
+    "n": 100,
+    "k": 100,
+    "p": [
+     1.0,
+     0.9630051925239981,
+     0.9999999999999999
+    ],
+    "tv_med": 42.0,
+    "vmin_med": 0.940230342371801,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": 14.0,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": -16.5,
+      "miss": 66
+     },
+     "info_m1.00": {
+      "lead_med": 35.0,
+      "miss": 7
+     },
+     "volt": {
+      "lead_med": 13.5,
+      "miss": 0
+     }
+    }
+   },
+   "export_vmax_med": 1.0096810588454428,
+   "export_over": [
+    0.0,
+    0.0,
+    0.03699480747600191
+   ],
+   "export_over_min": 0.0
+  },
+  {
+   "pv_share": 0.2,
+   "share": 0.6,
+   "noevent": {
+    "n": 100,
+    "k": 3,
+    "p": [
+     0.03,
+     0.010254338223414816,
+     0.08452078080402699
+    ],
+    "tv_med": 470.0,
+    "vmin_med": 0.953251048130265,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": null,
+      "miss": 3
+     },
+     "ami_m1.00": {
+      "lead_med": 5.0,
+      "miss": 1
+     },
+     "info_m1.00": {
+      "lead_med": null,
+      "miss": 3
+     },
+     "volt": {
+      "lead_med": 25.0,
+      "miss": 0
+     }
+    }
+   },
+   "event": {
+    "n": 100,
+    "k": 100,
+    "p": [
+     1.0,
+     0.9630051925239981,
+     0.9999999999999999
+    ],
+    "tv_med": 35.0,
+    "vmin_med": 0.938601263071191,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": 7.0,
+      "miss": 3
+     },
+     "ami_m1.00": {
+      "lead_med": -24.0,
+      "miss": 70
+     },
+     "info_m1.00": {
+      "lead_med": 27.0,
+      "miss": 8
+     },
+     "volt": {
+      "lead_med": 11.0,
+      "miss": 0
+     }
+    }
+   },
+   "export_vmax_med": 1.0096810588454428,
+   "export_over": [
+    0.0,
+    0.0,
+    0.03699480747600191
+   ],
+   "export_over_min": 0.0
+  },
+  {
+   "pv_share": 0.2,
+   "share": 1.0,
+   "noevent": {
+    "n": 100,
+    "k": 29,
+    "p": [
+     0.29,
+     0.21014706973984146,
+     0.38539074940007934
+    ],
+    "tv_med": 470.0,
+    "vmin_med": 0.9508956795093331,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": null,
+      "miss": 29
+     },
+     "ami_m1.00": {
+      "lead_med": -74.0,
+      "miss": 19
+     },
+     "info_m1.00": {
+      "lead_med": null,
+      "miss": 29
+     },
+     "volt": {
+      "lead_med": 23.0,
+      "miss": 0
+     }
+    }
+   },
+   "event": {
+    "n": 100,
+    "k": 100,
+    "p": [
+     1.0,
+     0.9630051925239981,
+     0.9999999999999999
+    ],
+    "tv_med": 27.0,
+    "vmin_med": 0.9356414377151125,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": -1.0,
+      "miss": 58
+     },
+     "ami_m1.00": {
+      "lead_med": -31.5,
+      "miss": 70
+     },
+     "info_m1.00": {
+      "lead_med": 20.0,
+      "miss": 8
+     },
+     "volt": {
+      "lead_med": 9.0,
+      "miss": 0
+     }
+    }
+   },
+   "export_vmax_med": 1.009681058574653,
+   "export_over": [
+    0.0,
+    0.0,
+    0.03699480747600191
+   ],
+   "export_over_min": 0.0
+  },
+  {
+   "pv_share": 0.4,
+   "share": 0.0,
+   "noevent": {
+    "n": 100,
+    "k": 0,
+    "p": [
+     0.0,
+     0.0,
+     0.03699480747600191
+    ],
+    "tv_med": null,
+    "vmin_med": 0.955575389710763,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "info_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "volt": {
+      "lead_med": null,
+      "miss": 0
+     }
+    }
+   },
+   "event": {
+    "n": 100,
+    "k": 100,
+    "p": [
+     1.0,
+     0.9630051925239981,
+     0.9999999999999999
+    ],
+    "tv_med": 60.0,
+    "vmin_med": 0.9420842534462122,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": 30.0,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": 13.5,
+      "miss": 36
+     },
+     "info_m1.00": {
+      "lead_med": 53.0,
+      "miss": 7
+     },
+     "volt": {
+      "lead_med": 14.0,
+      "miss": 0
+     }
+    }
+   },
+   "export_vmax_med": 1.0298935767763515,
+   "export_over": [
+    0.0,
+    0.0,
+    0.03699480747600191
+   ],
+   "export_over_min": 0.0
+  },
+  {
+   "pv_share": 0.4,
+   "share": 0.15,
+   "noevent": {
+    "n": 100,
+    "k": 0,
+    "p": [
+     0.0,
+     0.0,
+     0.03699480747600191
+    ],
+    "tv_med": null,
+    "vmin_med": 0.9546157560020052,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "info_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "volt": {
+      "lead_med": null,
+      "miss": 0
+     }
+    }
+   },
+   "event": {
+    "n": 100,
+    "k": 100,
+    "p": [
+     1.0,
+     0.9630051925239981,
+     0.9999999999999999
+    ],
+    "tv_med": 55.0,
+    "vmin_med": 0.9404652333098132,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": 25.0,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": 5.5,
+      "miss": 45
+     },
+     "info_m1.00": {
+      "lead_med": 49.0,
+      "miss": 7
+     },
+     "volt": {
+      "lead_med": 14.0,
+      "miss": 0
+     }
+    }
+   },
+   "export_vmax_med": 1.0302433174836019,
+   "export_over": [
+    0.0,
+    0.0,
+    0.03699480747600191
+   ],
+   "export_over_min": 0.0
+  },
+  {
+   "pv_share": 0.4,
+   "share": 0.3,
+   "noevent": {
+    "n": 100,
+    "k": 3,
+    "p": [
+     0.03,
+     0.010254338223414816,
+     0.08452078080402699
+    ],
+    "tv_med": 480.0,
+    "vmin_med": 0.9534705927998397,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": null,
+      "miss": 3
+     },
+     "ami_m1.00": {
+      "lead_med": 15.0,
+      "miss": 1
+     },
+     "info_m1.00": {
+      "lead_med": null,
+      "miss": 3
+     },
+     "volt": {
+      "lead_med": 11.0,
+      "miss": 0
+     }
+    }
+   },
+   "event": {
+    "n": 100,
+    "k": 100,
+    "p": [
+     1.0,
+     0.9630051925239981,
+     0.9999999999999999
+    ],
+    "tv_med": 48.0,
+    "vmin_med": 0.938835256499071,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": 19.0,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": 0.5,
+      "miss": 49
+     },
+     "info_m1.00": {
+      "lead_med": 42.0,
+      "miss": 7
+     },
+     "volt": {
+      "lead_med": 13.0,
+      "miss": 0
+     }
+    }
+   },
+   "export_vmax_med": 1.030679441606495,
+   "export_over": [
+    0.0,
+    0.0,
+    0.03699480747600191
+   ],
+   "export_over_min": 0.0
+  },
+  {
+   "pv_share": 0.4,
+   "share": 0.6,
+   "noevent": {
+    "n": 100,
+    "k": 22,
+    "p": [
+     0.22,
+     0.15001174503655804,
+     0.3107053471500031
+    ],
+    "tv_med": 480.0,
+    "vmin_med": 0.9511155570870374,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": null,
+      "miss": 22
+     },
+     "ami_m1.00": {
+      "lead_med": 135.0,
+      "miss": 9
+     },
+     "info_m1.00": {
+      "lead_med": null,
+      "miss": 22
+     },
+     "volt": {
+      "lead_med": 14.0,
+      "miss": 0
+     }
+    }
+   },
+   "event": {
+    "n": 100,
+    "k": 100,
+    "p": [
+     1.0,
+     0.9630051925239981,
+     0.9999999999999999
+    ],
+    "tv_med": 37.0,
+    "vmin_med": 0.9353077556391778,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": 7.5,
+      "miss": 1
+     },
+     "ami_m1.00": {
+      "lead_med": -8.5,
+      "miss": 53
+     },
+     "info_m1.00": {
+      "lead_med": 31.0,
+      "miss": 8
+     },
+     "volt": {
+      "lead_med": 10.0,
+      "miss": 0
+     }
+    }
+   },
+   "export_vmax_med": 1.0316031482802663,
+   "export_over": [
+    0.0,
+    0.0,
+    0.03699480747600191
+   ],
+   "export_over_min": 0.0
+  },
+  {
+   "pv_share": 0.4,
+   "share": 1.0,
+   "noevent": {
+    "n": 100,
+    "k": 95,
+    "p": [
+     0.95,
+     0.8882480347279118,
+     0.9784566385436864
+    ],
+    "tv_med": 468.0,
+    "vmin_med": 0.9468752906249762,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": -964.0,
+      "miss": 95
+     },
+     "ami_m1.00": {
+      "lead_med": 119.0,
+      "miss": 51
+     },
+     "info_m1.00": {
+      "lead_med": -603.0,
+      "miss": 95
+     },
+     "volt": {
+      "lead_med": 17.0,
+      "miss": 0
+     }
+    }
+   },
+   "event": {
+    "n": 100,
+    "k": 100,
+    "p": [
+     1.0,
+     0.9630051925239981,
+     0.9999999999999999
+    ],
+    "tv_med": 25.0,
+    "vmin_med": 0.9289667966246151,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": -5.0,
+      "miss": 95
+     },
+     "ami_m1.00": {
+      "lead_med": -22.0,
+      "miss": 53
+     },
+     "info_m1.00": {
+      "lead_med": 18.0,
+      "miss": 8
+     },
+     "volt": {
+      "lead_med": 7.0,
+      "miss": 0
+     }
+    }
+   },
+   "export_vmax_med": 1.0331525193565625,
+   "export_over": [
+    0.0,
+    0.0,
+    0.03699480747600191
+   ],
+   "export_over_min": 0.0
+  }
+ ],
+ "capov": [
+  {
+   "share": 0.0,
+   "noevent": {
+    "n": 100,
+    "k": 0,
+    "p": [
+     0.0,
+     0.0,
+     0.03699480747600191
+    ],
+    "tv_med": null,
+    "vmin_med": 0.9561826796380074,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "info_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "volt": {
+      "lead_med": null,
+      "miss": 0
+     }
+    }
+   },
+   "event": {
+    "n": 100,
+    "k": 100,
+    "p": [
+     1.0,
+     0.9630051925239981,
+     0.9999999999999999
+    ],
+    "tv_med": 49.5,
+    "vmin_med": 0.9422540391030823,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": 22.0,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": -15.0,
+      "miss": 67
+     },
+     "info_m1.00": {
+      "lead_med": 43.0,
+      "miss": 8
+     },
+     "volt": {
+      "lead_med": 15.0,
+      "miss": 0
+     }
+    }
+   }
+  },
+  {
+   "share": 0.25,
+   "noevent": {
+    "n": 100,
+    "k": 0,
+    "p": [
+     0.0,
+     0.0,
+     0.03699480747600191
+    ],
+    "tv_med": null,
+    "vmin_med": 0.9556314526869765,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "info_m1.00": {
+      "lead_med": null,
+      "miss": 0
+     },
+     "volt": {
+      "lead_med": null,
+      "miss": 0
+     }
+    }
+   },
+   "event": {
+    "n": 100,
+    "k": 100,
+    "p": [
+     1.0,
+     0.9630051925239981,
+     0.9999999999999999
+    ],
+    "tv_med": 49.0,
+    "vmin_med": 0.9422302925071766,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": 22.0,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": -3.0,
+      "miss": 54
+     },
+     "info_m1.00": {
+      "lead_med": 42.0,
+      "miss": 8
+     },
+     "volt": {
+      "lead_med": 15.5,
+      "miss": 0
+     }
+    }
+   }
+  },
+  {
+   "share": 0.5,
+   "noevent": {
+    "n": 100,
+    "k": 2,
+    "p": [
+     0.02,
+     0.005501852234968185,
+     0.07001316294199365
+    ],
+    "tv_med": 670.0,
+    "vmin_med": 0.9551239180331401,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": -2.0,
+      "miss": 2
+     },
+     "ami_m1.00": {
+      "lead_med": 32.5,
+      "miss": 1
+     },
+     "info_m1.00": {
+      "lead_med": null,
+      "miss": 2
+     },
+     "volt": {
+      "lead_med": 3.0,
+      "miss": 0
+     }
+    }
+   },
+   "event": {
+    "n": 100,
+    "k": 100,
+    "p": [
+     1.0,
+     0.9630051925239981,
+     0.9999999999999999
+    ],
+    "tv_med": 48.5,
+    "vmin_med": 0.9419791187716055,
+    "det": {
+     "head_k5_m1.00": {
+      "lead_med": 22.0,
+      "miss": 0
+     },
+     "ami_m1.00": {
+      "lead_med": 4.5,
+      "miss": 47
+     },
+     "info_m1.00": {
+      "lead_med": 42.0,
+      "miss": 8
+     },
+     "volt": {
+      "lead_med": 15.0,
+      "miss": 0
+     }
+    }
+   }
+  }
+ ]
+}

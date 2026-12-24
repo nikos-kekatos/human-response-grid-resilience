@@ -1,0 +1,2 @@
+Source: https://cmte.ieee.org/pes-testfeeders/wp-content/uploads/sites/167/2017/08/European_LV_Test_Feeder_v2.zip
+Downloaded 2026-11-15. 100 household profiles, 1-min, 1440 pts, column mult (kW).

@@ -1,0 +1,2 @@
+2026-11-15 22:05:47
+max |V| difference vs pandapower NR over 20 random cases: 7.23e-11 pu
