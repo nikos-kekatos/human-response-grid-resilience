@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Evaluate the race condition of Proposition 3 for the nine E3 cells. Light: mean-field only.
 A(t) = pi_eff * sum_s dE(s) F_d(t - s) with F_d the log-normal delay CDF (every believer acts: conservative);
-a* = 0.085 (RESULTS.md 1a, AC + volt-var at 20:00, the minimum over the evening); eps_bar = min(1, eps (0.5 + tau_mean));
+a* = 0.085 (RESULTS.md 1a, AC + volt-var at 20:00, the minimum over the evening); eps_bar = E[min(1, eps (0.5 + tau_i))] over the trust distribution;
 rho = Gamma(T_rho) from the mean-field reach of the correction; the latest safe issue time is maximised over T_rho.
 Writes results/prop3_eval.json."""
 import json, os
@@ -26,7 +26,7 @@ Ainf = pe * E[-1]
 out = dict(a_star=ASTAR, A_inf=float(Ainf), pi_eff=pe, kbar=kb, cells=[])
 for rc in (0.2, 0.4, 0.8):
     for eps in (0.3, 0.6, 0.9):
-        acc = min(1.0, eps * (0.5 + c["tau_mean"]))
+        acc = A.acc_mean(dict(c, eps=eps))
         G = A.mf_reach(0, rc, c["beta_c"], c["gamma"], kb, acc)
         best = None; infeasible_all = True
         for Tr in (5, 10, 15, 20, 30, 45, 60, 90):

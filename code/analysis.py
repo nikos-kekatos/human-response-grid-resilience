@@ -244,16 +244,23 @@ def mf_reach(t_c, r_c, beta_c, gamma, kbar, acc, T=cpss.T):
     return R
 
 
+def acc_mean(c, n=200000, seed=7):
+    """population-mean correction acceptance E[min(1, eps (0.5 + tau_i))] over the Beta trust distribution"""
+    rng = np.random.default_rng(seed)
+    tau = rng.beta(c["tau_mean"] * c["tau_conc"], (1 - c["tau_mean"]) * c["tau_conc"], n)
+    return float(np.mean(np.minimum(1.0, c["eps"] * (0.5 + tau))))
+
+
 def race_curve(case, c, kstar, t_c_list, seeds=(0,)):
     """for each correction issue time t_c: mean-field peak excess pi (dE*K_c)(t) - kappa*(t) and the
     predicted first crossing; K_c thins each believer's action by 1 - eps_eff R(ta) and reverts acting
     customers with eps_A R(t)."""
     pe = pi_eff(c); kb = mean_degree(case, c)
     E = mf_exposure(c, kb, pi_eff=pe)
-    acc = c["eps"] * (0.5 + c["tau_mean"])
+    acc = acc_mean(c)
     out = []
     for t_c in t_c_list:
-        R = mf_reach(t_c, c["r_c"], c["beta_c"], c["gamma"], kb, min(acc, 1.0))
+        R = mf_reach(t_c, c["r_c"], c["beta_c"], c["gamma"], kb, acc)
         S, K = kernel_corr(case, c, seeds, R, acc)
         P = pe * (np.diff(np.concatenate([[0.0], E]))[S][:, None] * K).sum(0)
         out.append(dict(t_c=int(t_c), cross=first_cross(P, kstar, c["t0"]),

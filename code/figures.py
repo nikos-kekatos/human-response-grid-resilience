@@ -86,7 +86,7 @@ def fig_e2_factors():
     d = load("e2_grid.json"); s = load("e2_sobol.json")
     if d is None:
         return
-    fig, axs = plt.subplots(1, 4, figsize=(7.2, 2.0))
+    fig, axs = plt.subplots(1, 3, figsize=(7.2, 2.1))
     ax = axs[0]
     D = sorted({x["d"] for x in d["delay"]})
     for k, dm in enumerate(D):
@@ -107,21 +107,6 @@ def fig_e2_factors():
         rows = [x for x in d["ev"] if x["ev"] == ev]
         ax.plot([x["r"] for x in rows], [x["p"][0] for x in rows], "o-", ms=2.5, color=C[k], label="%d%%" % (100 * ev))
     ax.set_xlabel("broadcast reach $r$"); ax.set_ylabel("P(violation)"); ax.set_title("(C) EV share"); ax.legend(frameon=False, fontsize=6)
-    ax = axs[3]
-    if s:
-        m = s["viol"]                       # violation indicator, as in the text
-        y = np.arange(len(m["par"]))
-        st, s1 = np.array(m["ST"]), np.array(m["S1"]); stc, s1c = np.array(m["ST_ci"]).T, np.array(m["S1_ci"]).T
-        ax.barh(y + 0.2, st, 0.4, color="0.3", label="total", xerr=[st - stc[:, 0], stc[:, 1] - st], capsize=1.5,
-                error_kw=dict(lw=0.6))
-        s1p = np.maximum(s1, 0)
-        ax.barh(y - 0.2, s1p, 0.4, color="0.7", label="first order",
-                xerr=[s1p - np.maximum(s1c[:, 0], 0), s1c[:, 1] - s1p], capsize=1.5, error_kw=dict(lw=0.6))
-        lab = {"seed_reach": "reach", "pi_bar": "belief", "d_med": "delay", "beta": "spread",
-               "t0": "injection time", "app_scale": "appliance power", "batt_share": "battery share"}
-        ax.set_yticks(y); ax.set_yticklabels([lab.get(p, p) for p in m["par"]])
-        ax.set_xlim(0, 1.0); ax.set_xlabel("Sobol index")
-        ax.set_title("(D) Sobol indices"); ax.legend(frameon=False, fontsize=6, loc="center right")
     fig.tight_layout()
     fig.savefig(os.path.join(FIG, "e2_factors.pdf"))
 
@@ -152,7 +137,7 @@ def fig_e6():
     r4 = load("robust4.json"); r5 = load("robust5.json")
     if d is None:
         return
-    if tm:      # 2026-11-15: operator alerted from the rumour time (strategies without an operator are unchanged)
+    if tm:      # operator alerted from the time of the false message (strategies without an operator are unchanged)
         for n, x in tm["b"].items():
             d["strategies"][n] = x
     if ex:
@@ -164,28 +149,14 @@ def fig_e6():
            "curtail_ev": "EV curtailment", "random_restart": "random restart", "staged": "staged restoration",
            "combined": "combined", "auto_oltc": "automatic tap changer",
            "auto_oltc_correction": "automatic tap changer + correction"}
-    fig, axs = plt.subplots(1, 2, figsize=(7.0, 2.4))
-    ax = axs[0]
+    fig, ax = plt.subplots(1, 1, figsize=(5.0, 2.6))
     names = list(d["strategies"].keys())
     ens = [d["strategies"][n]["res_def"] for n in names]
     ci = np.array([d["strategies"][n]["res_def_ci"] for n in names])
     y = np.arange(len(names))
     ax.barh(y, ens, color="0.6", xerr=[np.array(ens) - ci[:, 0], ci[:, 1] - np.array(ens)], capsize=2)
     ax.set_yticks(y); ax.set_yticklabels([LAB.get(n, n) for n in names])
-    ax.set_xlabel("resilience loss (customer-minutes per customer)"); ax.invert_yaxis(); ax.set_title("(A) strategies")
-    ax = axs[1]
-    for k, pol in enumerate(("correction", "dr_call")):
-        rows = [x for x in d["sequence"] if x["policy"] == pol]
-        p = np.array([x["p"] for x in rows]); ev = np.array([x["event"] for x in rows])
-        ax.errorbar(ev, p[:, 0], yerr=[p[:, 0] - p[:, 1], p[:, 2] - p[:, 0]], fmt="o-", ms=3, capsize=2, color=C[k],
-                    label={"correction": "correction", "dr_call": "DR call"}[pol])
-        if r5 and r5.get("seq_fixed_centre"):
-            rows = [x for x in r5["seq_fixed_centre"] if x["policy"] == pol]
-            p = np.array([x["p"] for x in rows])
-            ax.errorbar(ev + 0.15, p[:, 0], yerr=[p[:, 0] - p[:, 1], p[:, 2] - p[:, 0]], fmt="s--", ms=2.5, capsize=2,
-                        color=C[k], alpha=0.6, label={"correction": "correction", "dr_call": "DR call"}[pol] + ", fixed center")
-    ax.set_ylim(0, 1.05); ax.set_title("(B) repeated events")
-    ax.set_xlabel("event number"); ax.set_ylabel("P(violation), 95% interval"); ax.legend(frameon=False, fontsize=6)
+    ax.set_xlabel("resilience loss (customer-minutes per customer)"); ax.invert_yaxis()
     fig.tight_layout()
     fig.savefig(os.path.join(FIG, "e6_strategies.pdf"))
 

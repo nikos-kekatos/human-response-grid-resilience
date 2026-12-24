@@ -1,0 +1,2255 @@
+{
+ "blocks": [
+  {
+   "block": "19:00, belief 0.25, N 2700, delay zero",
+   "prediction": "AC-corrected (3-sample kernel, e1_post)",
+   "summary": {
+    "n": 6,
+    "n_cross": 3,
+    "n_cross_with_median": 3,
+    "mean_abs": 1.0,
+    "max_abs": 3.0,
+    "n_early": 0,
+    "n_same": 2,
+    "n_late": 1,
+    "missed": 1,
+    "false_alarm": 0,
+    "n_lower": 4,
+    "lower_ok": 4,
+    "n_both": 2,
+    "inside": 2,
+    "cross_k_min": 91,
+    "nocross_k_max": 59
+   },
+   "rows": [
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.1,
+     "k": 4,
+     "tv_med": 61.5,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.2,
+     "k": 18,
+     "tv_med": 60.5,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.3,
+     "k": 59,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": 60,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.4,
+     "k": 91,
+     "tv_med": 60.0,
+     "pred": 60,
+     "lower": 50,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.6,
+     "k": 100,
+     "tv_med": 34.0,
+     "pred": 37,
+     "lower": 33,
+     "upper": 46
+    },
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.8,
+     "k": 100,
+     "tv_med": 15.0,
+     "pred": 15,
+     "lower": 11,
+     "upper": 31
+    }
+   ]
+  },
+  {
+   "block": "19:00, belief 0.25, N 2700, delay LN15",
+   "prediction": "AC-corrected (3-sample kernel, e1_post)",
+   "summary": {
+    "n": 6,
+    "n_cross": 3,
+    "n_cross_with_median": 3,
+    "mean_abs": 0.3333333333333333,
+    "max_abs": 1.0,
+    "n_early": 1,
+    "n_same": 2,
+    "n_late": 0,
+    "missed": 1,
+    "false_alarm": 0,
+    "n_lower": 4,
+    "lower_ok": 4,
+    "n_both": 2,
+    "inside": 2,
+    "cross_k_min": 94,
+    "nocross_k_max": 65
+   },
+   "rows": [
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.1,
+     "k": 2,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.2,
+     "k": 16,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.3,
+     "k": 65,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": 60,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.4,
+     "k": 94,
+     "tv_med": 60.0,
+     "pred": 60,
+     "lower": 50,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.6,
+     "k": 100,
+     "tv_med": 46.0,
+     "pred": 45,
+     "lower": 33,
+     "upper": 57
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.8,
+     "k": 100,
+     "tv_med": 34.0,
+     "pred": 34,
+     "lower": 11,
+     "upper": 43
+    }
+   ]
+  },
+  {
+   "block": "19:00, belief 0.25, N 2700, delay LN30",
+   "prediction": "AC-corrected (3-sample kernel, e1_post)",
+   "summary": {
+    "n": 6,
+    "n_cross": 2,
+    "n_cross_with_median": 2,
+    "mean_abs": 3.0,
+    "max_abs": 4.0,
+    "n_early": 2,
+    "n_same": 0,
+    "n_late": 0,
+    "missed": 1,
+    "false_alarm": 0,
+    "n_lower": 4,
+    "lower_ok": 4,
+    "n_both": 2,
+    "inside": 2,
+    "cross_k_min": 98,
+    "nocross_k_max": 79
+   },
+   "rows": [
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.1,
+     "k": 1,
+     "tv_med": 62.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.2,
+     "k": 10,
+     "tv_med": 61.5,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.3,
+     "k": 41,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": 60,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.4,
+     "k": 79,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": 50,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.6,
+     "k": 98,
+     "tv_med": 60.0,
+     "pred": 56,
+     "lower": 33,
+     "upper": 60
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.8,
+     "k": 100,
+     "tv_med": 48.0,
+     "pred": 46,
+     "lower": 11,
+     "upper": 55
+    }
+   ]
+  },
+  {
+   "block": "19:00, belief 0.25, N 2700, delay LN60",
+   "prediction": "AC-corrected (3-sample kernel, e1_post)",
+   "summary": {
+    "n": 6,
+    "n_cross": 1,
+    "n_cross_with_median": 1,
+    "mean_abs": 0.0,
+    "max_abs": 0.0,
+    "n_early": 0,
+    "n_same": 1,
+    "n_late": 0,
+    "missed": 1,
+    "false_alarm": 0,
+    "n_lower": 4,
+    "lower_ok": 4,
+    "n_both": 1,
+    "inside": 1,
+    "cross_k_min": 97,
+    "nocross_k_max": 77
+   },
+   "rows": [
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.1,
+     "k": 1,
+     "tv_med": 68.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.2,
+     "k": 2,
+     "tv_med": 63.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.3,
+     "k": 9,
+     "tv_med": 62.0,
+     "pred": null,
+     "lower": 60,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.4,
+     "k": 24,
+     "tv_med": 63.5,
+     "pred": null,
+     "lower": 50,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.6,
+     "k": 77,
+     "tv_med": 62.0,
+     "pred": null,
+     "lower": 33,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.8,
+     "k": 97,
+     "tv_med": 60.0,
+     "pred": 60,
+     "lower": 11,
+     "upper": 71
+    }
+   ]
+  },
+  {
+   "block": "19:00, belief 0.25, N 2700, all four delays",
+   "prediction": "AC-corrected (3-sample kernel, e1_post)",
+   "summary": {
+    "n": 24,
+    "n_cross": 9,
+    "n_cross_with_median": 9,
+    "mean_abs": 1.1111111111111112,
+    "max_abs": 4.0,
+    "n_early": 3,
+    "n_same": 5,
+    "n_late": 1,
+    "missed": 4,
+    "false_alarm": 0,
+    "n_lower": 16,
+    "lower_ok": 16,
+    "n_both": 7,
+    "inside": 7,
+    "cross_k_min": 91,
+    "nocross_k_max": 79
+   },
+   "rows": [
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.1,
+     "k": 4,
+     "tv_med": 61.5,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.2,
+     "k": 18,
+     "tv_med": 60.5,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.3,
+     "k": 59,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": 60,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.4,
+     "k": 91,
+     "tv_med": 60.0,
+     "pred": 60,
+     "lower": 50,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.6,
+     "k": 100,
+     "tv_med": 34.0,
+     "pred": 37,
+     "lower": 33,
+     "upper": 46
+    },
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.8,
+     "k": 100,
+     "tv_med": 15.0,
+     "pred": 15,
+     "lower": 11,
+     "upper": 31
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.1,
+     "k": 2,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.2,
+     "k": 16,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.3,
+     "k": 65,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": 60,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.4,
+     "k": 94,
+     "tv_med": 60.0,
+     "pred": 60,
+     "lower": 50,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.6,
+     "k": 100,
+     "tv_med": 46.0,
+     "pred": 45,
+     "lower": 33,
+     "upper": 57
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.8,
+     "k": 100,
+     "tv_med": 34.0,
+     "pred": 34,
+     "lower": 11,
+     "upper": 43
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.1,
+     "k": 1,
+     "tv_med": 62.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.2,
+     "k": 10,
+     "tv_med": 61.5,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.3,
+     "k": 41,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": 60,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.4,
+     "k": 79,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": 50,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.6,
+     "k": 98,
+     "tv_med": 60.0,
+     "pred": 56,
+     "lower": 33,
+     "upper": 60
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.8,
+     "k": 100,
+     "tv_med": 48.0,
+     "pred": 46,
+     "lower": 11,
+     "upper": 55
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.1,
+     "k": 1,
+     "tv_med": 68.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.2,
+     "k": 2,
+     "tv_med": 63.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.3,
+     "k": 9,
+     "tv_med": 62.0,
+     "pred": null,
+     "lower": 60,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.4,
+     "k": 24,
+     "tv_med": 63.5,
+     "pred": null,
+     "lower": 50,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.6,
+     "k": 77,
+     "tv_med": 62.0,
+     "pred": null,
+     "lower": 33,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.8,
+     "k": 97,
+     "tv_med": 60.0,
+     "pred": 60,
+     "lower": 11,
+     "upper": 71
+    }
+   ]
+  },
+  {
+   "block": "19:00, belief 0.25, N 2700, delay zero",
+   "prediction": "LinDistFlow (3-sample kernel, e1_post; bounds not stored)",
+   "summary": {
+    "n": 6,
+    "n_cross": 3,
+    "n_cross_with_median": 3,
+    "mean_abs": 14.333333333333334,
+    "max_abs": 15.0,
+    "n_early": 3,
+    "n_same": 0,
+    "n_late": 0,
+    "missed": 1,
+    "false_alarm": 0,
+    "n_lower": 0,
+    "lower_ok": 0,
+    "n_both": 0,
+    "inside": 0,
+    "cross_k_min": 91,
+    "nocross_k_max": 59
+   },
+   "rows": [
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.1,
+     "k": 4,
+     "tv_med": 61.5,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.2,
+     "k": 18,
+     "tv_med": 60.5,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.3,
+     "k": 59,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.4,
+     "k": 91,
+     "tv_med": 60.0,
+     "pred": 47,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.6,
+     "k": 100,
+     "tv_med": 34.0,
+     "pred": 19,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.8,
+     "k": 100,
+     "tv_med": 15.0,
+     "pred": 0,
+     "lower": null,
+     "upper": null
+    }
+   ]
+  },
+  {
+   "block": "19:00, belief 0.25, N 2700, delay LN15",
+   "prediction": "LinDistFlow (3-sample kernel, e1_post; bounds not stored)",
+   "summary": {
+    "n": 6,
+    "n_cross": 3,
+    "n_cross_with_median": 3,
+    "mean_abs": 6.0,
+    "max_abs": 11.0,
+    "n_early": 2,
+    "n_same": 1,
+    "n_late": 0,
+    "missed": 1,
+    "false_alarm": 0,
+    "n_lower": 0,
+    "lower_ok": 0,
+    "n_both": 0,
+    "inside": 0,
+    "cross_k_min": 94,
+    "nocross_k_max": 65
+   },
+   "rows": [
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.1,
+     "k": 2,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.2,
+     "k": 16,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.3,
+     "k": 65,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.4,
+     "k": 94,
+     "tv_med": 60.0,
+     "pred": 60,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.6,
+     "k": 100,
+     "tv_med": 46.0,
+     "pred": 35,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.8,
+     "k": 100,
+     "tv_med": 34.0,
+     "pred": 27,
+     "lower": null,
+     "upper": null
+    }
+   ]
+  },
+  {
+   "block": "19:00, belief 0.25, N 2700, delay LN30",
+   "prediction": "LinDistFlow (3-sample kernel, e1_post; bounds not stored)",
+   "summary": {
+    "n": 6,
+    "n_cross": 3,
+    "n_cross_with_median": 3,
+    "mean_abs": 6.666666666666667,
+    "max_abs": 12.0,
+    "n_early": 2,
+    "n_same": 1,
+    "n_late": 0,
+    "missed": 0,
+    "false_alarm": 0,
+    "n_lower": 0,
+    "lower_ok": 0,
+    "n_both": 0,
+    "inside": 0,
+    "cross_k_min": 79,
+    "nocross_k_max": 41
+   },
+   "rows": [
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.1,
+     "k": 1,
+     "tv_med": 62.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.2,
+     "k": 10,
+     "tv_med": 61.5,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.3,
+     "k": 41,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.4,
+     "k": 79,
+     "tv_med": 60.0,
+     "pred": 60,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.6,
+     "k": 98,
+     "tv_med": 60.0,
+     "pred": 48,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.8,
+     "k": 100,
+     "tv_med": 48.0,
+     "pred": 40,
+     "lower": null,
+     "upper": null
+    }
+   ]
+  },
+  {
+   "block": "19:00, belief 0.25, N 2700, delay LN60",
+   "prediction": "LinDistFlow (3-sample kernel, e1_post; bounds not stored)",
+   "summary": {
+    "n": 6,
+    "n_cross": 2,
+    "n_cross_with_median": 2,
+    "mean_abs": 4.5,
+    "max_abs": 9.0,
+    "n_early": 0,
+    "n_same": 1,
+    "n_late": 1,
+    "missed": 0,
+    "false_alarm": 0,
+    "n_lower": 0,
+    "lower_ok": 0,
+    "n_both": 0,
+    "inside": 0,
+    "cross_k_min": 77,
+    "nocross_k_max": 24
+   },
+   "rows": [
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.1,
+     "k": 1,
+     "tv_med": 68.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.2,
+     "k": 2,
+     "tv_med": 63.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.3,
+     "k": 9,
+     "tv_med": 62.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.4,
+     "k": 24,
+     "tv_med": 63.5,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.6,
+     "k": 77,
+     "tv_med": 62.0,
+     "pred": 71,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.8,
+     "k": 97,
+     "tv_med": 60.0,
+     "pred": 60,
+     "lower": null,
+     "upper": null
+    }
+   ]
+  },
+  {
+   "block": "19:00, belief 0.25, N 2700, all four delays",
+   "prediction": "LinDistFlow (3-sample kernel, e1_post; bounds not stored)",
+   "summary": {
+    "n": 24,
+    "n_cross": 11,
+    "n_cross_with_median": 11,
+    "mean_abs": 8.181818181818182,
+    "max_abs": 15.0,
+    "n_early": 7,
+    "n_same": 3,
+    "n_late": 1,
+    "missed": 2,
+    "false_alarm": 0,
+    "n_lower": 0,
+    "lower_ok": 0,
+    "n_both": 0,
+    "inside": 0,
+    "cross_k_min": 77,
+    "nocross_k_max": 65
+   },
+   "rows": [
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.1,
+     "k": 4,
+     "tv_med": 61.5,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.2,
+     "k": 18,
+     "tv_med": 60.5,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.3,
+     "k": 59,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.4,
+     "k": 91,
+     "tv_med": 60.0,
+     "pred": 47,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.6,
+     "k": 100,
+     "tv_med": 34.0,
+     "pred": 19,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.8,
+     "k": 100,
+     "tv_med": 15.0,
+     "pred": 0,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.1,
+     "k": 2,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.2,
+     "k": 16,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.3,
+     "k": 65,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.4,
+     "k": 94,
+     "tv_med": 60.0,
+     "pred": 60,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.6,
+     "k": 100,
+     "tv_med": 46.0,
+     "pred": 35,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.8,
+     "k": 100,
+     "tv_med": 34.0,
+     "pred": 27,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.1,
+     "k": 1,
+     "tv_med": 62.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.2,
+     "k": 10,
+     "tv_med": 61.5,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.3,
+     "k": 41,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.4,
+     "k": 79,
+     "tv_med": 60.0,
+     "pred": 60,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.6,
+     "k": 98,
+     "tv_med": 60.0,
+     "pred": 48,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.8,
+     "k": 100,
+     "tv_med": 48.0,
+     "pred": 40,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.1,
+     "k": 1,
+     "tv_med": 68.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.2,
+     "k": 2,
+     "tv_med": 63.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.3,
+     "k": 9,
+     "tv_med": 62.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.4,
+     "k": 24,
+     "tv_med": 63.5,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.6,
+     "k": 77,
+     "tv_med": 62.0,
+     "pred": 71,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.8,
+     "k": 97,
+     "tv_med": 60.0,
+     "pred": 60,
+     "lower": null,
+     "upper": null
+    }
+   ]
+  },
+  {
+   "block": "19:00, belief 0.25, N 2700, delay zero",
+   "prediction": "LinDistFlow (1-sample kernel, e1_validation)",
+   "summary": {
+    "n": 6,
+    "n_cross": 3,
+    "n_cross_with_median": 3,
+    "mean_abs": 14.333333333333334,
+    "max_abs": 15.0,
+    "n_early": 3,
+    "n_same": 0,
+    "n_late": 0,
+    "missed": 1,
+    "false_alarm": 0,
+    "n_lower": 4,
+    "lower_ok": 4,
+    "n_both": 3,
+    "inside": 1,
+    "cross_k_min": 91,
+    "nocross_k_max": 59
+   },
+   "rows": [
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.1,
+     "k": 4,
+     "tv_med": 61.5,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.2,
+     "k": 18,
+     "tv_med": 60.5,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.3,
+     "k": 59,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": 60,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.4,
+     "k": 91,
+     "tv_med": 60.0,
+     "pred": 47,
+     "lower": 44,
+     "upper": 60
+    },
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.6,
+     "k": 100,
+     "tv_med": 34.0,
+     "pred": 19,
+     "lower": 15,
+     "upper": 33
+    },
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.8,
+     "k": 100,
+     "tv_med": 15.0,
+     "pred": 0,
+     "lower": 0,
+     "upper": 10
+    }
+   ]
+  },
+  {
+   "block": "19:00, belief 0.25, N 2700, delay LN15",
+   "prediction": "LinDistFlow (1-sample kernel, e1_validation)",
+   "summary": {
+    "n": 6,
+    "n_cross": 4,
+    "n_cross_with_median": 4,
+    "mean_abs": 5.25,
+    "max_abs": 11.0,
+    "n_early": 3,
+    "n_same": 1,
+    "n_late": 0,
+    "missed": 0,
+    "false_alarm": 0,
+    "n_lower": 4,
+    "lower_ok": 4,
+    "n_both": 2,
+    "inside": 1,
+    "cross_k_min": 65,
+    "nocross_k_max": 16
+   },
+   "rows": [
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.1,
+     "k": 2,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.2,
+     "k": 16,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.3,
+     "k": 65,
+     "tv_med": 60.0,
+     "pred": 60,
+     "lower": 60,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.4,
+     "k": 94,
+     "tv_med": 60.0,
+     "pred": 57,
+     "lower": 43,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.6,
+     "k": 100,
+     "tv_med": 46.0,
+     "pred": 35,
+     "lower": 15,
+     "upper": 47
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.8,
+     "k": 100,
+     "tv_med": 34.0,
+     "pred": 27,
+     "lower": 0,
+     "upper": 32
+    }
+   ]
+  },
+  {
+   "block": "19:00, belief 0.25, N 2700, delay LN30",
+   "prediction": "LinDistFlow (1-sample kernel, e1_validation)",
+   "summary": {
+    "n": 6,
+    "n_cross": 3,
+    "n_cross_with_median": 3,
+    "mean_abs": 7.0,
+    "max_abs": 12.0,
+    "n_early": 2,
+    "n_same": 1,
+    "n_late": 0,
+    "missed": 0,
+    "false_alarm": 0,
+    "n_lower": 4,
+    "lower_ok": 4,
+    "n_both": 2,
+    "inside": 1,
+    "cross_k_min": 79,
+    "nocross_k_max": 41
+   },
+   "rows": [
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.1,
+     "k": 1,
+     "tv_med": 62.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.2,
+     "k": 10,
+     "tv_med": 61.5,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.3,
+     "k": 41,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": 60,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.4,
+     "k": 79,
+     "tv_med": 60.0,
+     "pred": 60,
+     "lower": 43,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.6,
+     "k": 98,
+     "tv_med": 60.0,
+     "pred": 48,
+     "lower": 15,
+     "upper": 60
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.8,
+     "k": 100,
+     "tv_med": 48.0,
+     "pred": 39,
+     "lower": 0,
+     "upper": 46
+    }
+   ]
+  },
+  {
+   "block": "19:00, belief 0.25, N 2700, delay LN60",
+   "prediction": "LinDistFlow (1-sample kernel, e1_validation)",
+   "summary": {
+    "n": 6,
+    "n_cross": 2,
+    "n_cross_with_median": 2,
+    "mean_abs": 4.0,
+    "max_abs": 8.0,
+    "n_early": 0,
+    "n_same": 1,
+    "n_late": 1,
+    "missed": 0,
+    "false_alarm": 0,
+    "n_lower": 4,
+    "lower_ok": 4,
+    "n_both": 1,
+    "inside": 1,
+    "cross_k_min": 77,
+    "nocross_k_max": 24
+   },
+   "rows": [
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.1,
+     "k": 1,
+     "tv_med": 68.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.2,
+     "k": 2,
+     "tv_med": 63.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.3,
+     "k": 9,
+     "tv_med": 62.0,
+     "pred": null,
+     "lower": 60,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.4,
+     "k": 24,
+     "tv_med": 63.5,
+     "pred": null,
+     "lower": 43,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.6,
+     "k": 77,
+     "tv_med": 62.0,
+     "pred": 70,
+     "lower": 15,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.8,
+     "k": 97,
+     "tv_med": 60.0,
+     "pred": 60,
+     "lower": 0,
+     "upper": 60
+    }
+   ]
+  },
+  {
+   "block": "19:00, belief 0.25, N 2700, all four delays",
+   "prediction": "LinDistFlow (1-sample kernel, e1_validation)",
+   "summary": {
+    "n": 24,
+    "n_cross": 12,
+    "n_cross_with_median": 12,
+    "mean_abs": 7.75,
+    "max_abs": 15.0,
+    "n_early": 8,
+    "n_same": 3,
+    "n_late": 1,
+    "missed": 1,
+    "false_alarm": 0,
+    "n_lower": 16,
+    "lower_ok": 16,
+    "n_both": 8,
+    "inside": 4,
+    "cross_k_min": 65,
+    "nocross_k_max": 59
+   },
+   "rows": [
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.1,
+     "k": 4,
+     "tv_med": 61.5,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.2,
+     "k": 18,
+     "tv_med": 60.5,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.3,
+     "k": 59,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": 60,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.4,
+     "k": 91,
+     "tv_med": 60.0,
+     "pred": 47,
+     "lower": 44,
+     "upper": 60
+    },
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.6,
+     "k": 100,
+     "tv_med": 34.0,
+     "pred": 19,
+     "lower": 15,
+     "upper": 33
+    },
+    {
+     "N": 2700,
+     "delay": "zero",
+     "r": 0.8,
+     "k": 100,
+     "tv_med": 15.0,
+     "pred": 0,
+     "lower": 0,
+     "upper": 10
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.1,
+     "k": 2,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.2,
+     "k": 16,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.3,
+     "k": 65,
+     "tv_med": 60.0,
+     "pred": 60,
+     "lower": 60,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.4,
+     "k": 94,
+     "tv_med": 60.0,
+     "pred": 57,
+     "lower": 43,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.6,
+     "k": 100,
+     "tv_med": 46.0,
+     "pred": 35,
+     "lower": 15,
+     "upper": 47
+    },
+    {
+     "N": 2700,
+     "delay": "LN15",
+     "r": 0.8,
+     "k": 100,
+     "tv_med": 34.0,
+     "pred": 27,
+     "lower": 0,
+     "upper": 32
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.1,
+     "k": 1,
+     "tv_med": 62.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.2,
+     "k": 10,
+     "tv_med": 61.5,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.3,
+     "k": 41,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": 60,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.4,
+     "k": 79,
+     "tv_med": 60.0,
+     "pred": 60,
+     "lower": 43,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.6,
+     "k": 98,
+     "tv_med": 60.0,
+     "pred": 48,
+     "lower": 15,
+     "upper": 60
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.8,
+     "k": 100,
+     "tv_med": 48.0,
+     "pred": 39,
+     "lower": 0,
+     "upper": 46
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.1,
+     "k": 1,
+     "tv_med": 68.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.2,
+     "k": 2,
+     "tv_med": 63.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.3,
+     "k": 9,
+     "tv_med": 62.0,
+     "pred": null,
+     "lower": 60,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.4,
+     "k": 24,
+     "tv_med": 63.5,
+     "pred": null,
+     "lower": 43,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.6,
+     "k": 77,
+     "tv_med": 62.0,
+     "pred": 70,
+     "lower": 15,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN60",
+     "r": 0.8,
+     "k": 97,
+     "tv_med": 60.0,
+     "pred": 60,
+     "lower": 0,
+     "upper": 60
+    }
+   ]
+  },
+  {
+   "block": "19:00, belief 0.25, N 900, delay LN30",
+   "prediction": "LinDistFlow (1-sample kernel, e1_validation)",
+   "summary": {
+    "n": 6,
+    "n_cross": 0,
+    "n_cross_with_median": 0,
+    "mean_abs": null,
+    "max_abs": null,
+    "n_early": 0,
+    "n_same": 0,
+    "n_late": 0,
+    "missed": 0,
+    "false_alarm": 0,
+    "n_lower": 0,
+    "lower_ok": 0,
+    "n_both": 0,
+    "inside": 0,
+    "cross_k_min": null,
+    "nocross_k_max": 36
+   },
+   "rows": [
+    {
+     "N": 900,
+     "delay": "LN30",
+     "r": 0.1,
+     "k": 1,
+     "tv_med": 64.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 900,
+     "delay": "LN30",
+     "r": 0.2,
+     "k": 3,
+     "tv_med": 64.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 900,
+     "delay": "LN30",
+     "r": 0.3,
+     "k": 8,
+     "tv_med": 60.5,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 900,
+     "delay": "LN30",
+     "r": 0.4,
+     "k": 13,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 900,
+     "delay": "LN30",
+     "r": 0.6,
+     "k": 21,
+     "tv_med": 60.0,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    },
+    {
+     "N": 900,
+     "delay": "LN30",
+     "r": 0.8,
+     "k": 36,
+     "tv_med": 57.5,
+     "pred": null,
+     "lower": null,
+     "upper": null
+    }
+   ]
+  },
+  {
+   "block": "19:00, belief 0.25, N 5400, delay LN30",
+   "prediction": "LinDistFlow (1-sample kernel, e1_validation)",
+   "summary": {
+    "n": 6,
+    "n_cross": 2,
+    "n_cross_with_median": 2,
+    "mean_abs": 10.0,
+    "max_abs": 12.0,
+    "n_early": 2,
+    "n_same": 0,
+    "n_late": 0,
+    "missed": 0,
+    "false_alarm": 1,
+    "n_lower": 2,
+    "lower_ok": 2,
+    "n_both": 1,
+    "inside": 1,
+    "cross_k_min": 7,
+    "nocross_k_max": 0
+   },
+   "rows": [
+    {
+     "N": 5400,
+     "delay": "LN30",
+     "r": 0.1,
+     "k": 0,
+     "tv_med": null,
+     "pred": null,
+     "lower": 248,
+     "upper": null
+    },
+    {
+     "N": 5400,
+     "delay": "LN30",
+     "r": 0.2,
+     "k": 0,
+     "tv_med": null,
+     "pred": null,
+     "lower": 245,
+     "upper": null
+    },
+    {
+     "N": 5400,
+     "delay": "LN30",
+     "r": 0.3,
+     "k": 0,
+     "tv_med": null,
+     "pred": null,
+     "lower": 242,
+     "upper": null
+    },
+    {
+     "N": 5400,
+     "delay": "LN30",
+     "r": 0.4,
+     "k": 0,
+     "tv_med": null,
+     "pred": null,
+     "lower": 60,
+     "upper": null
+    },
+    {
+     "N": 5400,
+     "delay": "LN30",
+     "r": 0.6,
+     "k": 7,
+     "tv_med": 68.0,
+     "pred": 60,
+     "lower": 24,
+     "upper": null
+    },
+    {
+     "N": 5400,
+     "delay": "LN30",
+     "r": 0.8,
+     "k": 79,
+     "tv_med": 60.0,
+     "pred": 48,
+     "lower": 0,
+     "upper": 60
+    }
+   ]
+  },
+  {
+   "block": "16:00, belief 0.4, N 2700, delay LN30",
+   "prediction": "LinDistFlow (1-sample kernel, e1_validation) [robust3]",
+   "summary": {
+    "n": 6,
+    "n_cross": 0,
+    "n_cross_with_median": 0,
+    "mean_abs": null,
+    "max_abs": null,
+    "n_early": 0,
+    "n_same": 0,
+    "n_late": 0,
+    "missed": 0,
+    "false_alarm": 0,
+    "n_lower": 6,
+    "lower_ok": 6,
+    "n_both": 0,
+    "inside": 0,
+    "cross_k_min": null,
+    "nocross_k_max": 4
+   },
+   "rows": [
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.1,
+     "k": 2,
+     "tv_med": 244.0,
+     "pred": null,
+     "lower": 210,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.2,
+     "k": 2,
+     "tv_med": 240.5,
+     "pred": null,
+     "lower": 170,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.3,
+     "k": 3,
+     "tv_med": 241.0,
+     "pred": null,
+     "lower": 136,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.4,
+     "k": 3,
+     "tv_med": 241.0,
+     "pred": null,
+     "lower": 125,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.6,
+     "k": 4,
+     "tv_med": 241.0,
+     "pred": null,
+     "lower": 102,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.8,
+     "k": 3,
+     "tv_med": 240.0,
+     "pred": null,
+     "lower": 51,
+     "upper": null
+    }
+   ]
+  },
+  {
+   "block": "17:00, belief 0.4, N 2700, delay LN30",
+   "prediction": "LinDistFlow (1-sample kernel, e1_validation) [robust3]",
+   "summary": {
+    "n": 6,
+    "n_cross": 2,
+    "n_cross_with_median": 2,
+    "mean_abs": 13.0,
+    "max_abs": 14.0,
+    "n_early": 2,
+    "n_same": 0,
+    "n_late": 0,
+    "missed": 0,
+    "false_alarm": 1,
+    "n_lower": 6,
+    "lower_ok": 6,
+    "n_both": 1,
+    "inside": 1,
+    "cross_k_min": 23,
+    "nocross_k_max": 17
+   },
+   "rows": [
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.1,
+     "k": 4,
+     "tv_med": 183.0,
+     "pred": null,
+     "lower": 159,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.2,
+     "k": 11,
+     "tv_med": 181.0,
+     "pred": null,
+     "lower": 119,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.3,
+     "k": 17,
+     "tv_med": 180.0,
+     "pred": null,
+     "lower": 91,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.4,
+     "k": 15,
+     "tv_med": 180.0,
+     "pred": null,
+     "lower": 73,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.6,
+     "k": 23,
+     "tv_med": 98.0,
+     "pred": 84,
+     "lower": 54,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.8,
+     "k": 67,
+     "tv_med": 78.0,
+     "pred": 66,
+     "lower": 13,
+     "upper": 78
+    }
+   ]
+  },
+  {
+   "block": "21:00, belief 0.4, N 2700, delay LN30",
+   "prediction": "LinDistFlow (1-sample kernel, e1_validation) [robust3]",
+   "summary": {
+    "n": 6,
+    "n_cross": 4,
+    "n_cross_with_median": 4,
+    "mean_abs": 1.875,
+    "max_abs": 3.0,
+    "n_early": 4,
+    "n_same": 0,
+    "n_late": 0,
+    "missed": 0,
+    "false_alarm": 0,
+    "n_lower": 6,
+    "lower_ok": 6,
+    "n_both": 2,
+    "inside": 2,
+    "cross_k_min": 70,
+    "nocross_k_max": 8
+   },
+   "rows": [
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.1,
+     "k": 1,
+     "tv_med": 130.0,
+     "pred": null,
+     "lower": 130,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.2,
+     "k": 8,
+     "tv_med": 54.0,
+     "pred": null,
+     "lower": 41,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.3,
+     "k": 70,
+     "tv_med": 54.5,
+     "pred": 54,
+     "lower": 1,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.4,
+     "k": 99,
+     "tv_med": 46.0,
+     "pred": 43,
+     "lower": 0,
+     "upper": null
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.6,
+     "k": 100,
+     "tv_med": 32.0,
+     "pred": 30,
+     "lower": 0,
+     "upper": 41
+    },
+    {
+     "N": 2700,
+     "delay": "LN30",
+     "r": 0.8,
+     "k": 100,
+     "tv_med": 26.0,
+     "pred": 24,
+     "lower": 0,
+     "upper": 29
+    }
+   ]
+  }
+ ],
+ "pred_lin_rows_equal_mf_ac_pred_lin": false,
+ "ratio_ac_lin": {
+  "t_min_after_noon": [
+   300,
+   330,
+   360,
+   390,
+   420,
+   450,
+   480,
+   510,
+   540,
+   570,
+   600,
+   630
+  ],
+  "ac_over_lin": [
+   1.214493660436186,
+   1.2260029832027242,
+   1.2378345325558118,
+   1.2472956670158717,
+   1.2292790415417993,
+   1.2480012933499662,
+   1.072365833148244,
+   1.0753387840849733,
+   1.0779674041474472,
+   1.0775794473223068,
+   1.076961070245528,
+   1.0792029924905104
+  ]
+ }
+}

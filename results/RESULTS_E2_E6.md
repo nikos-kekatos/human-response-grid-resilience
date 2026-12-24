@@ -812,7 +812,7 @@ AND rule false alarms (of 60): normal 0, herding 0, chatter 0, chatter_strong 0
   {
    "r_c": 0.2,
    "eps": 0.3,
-   "eps_bar": 0.33,
+   "eps_bar": 0.3300811582623843,
    "infeasible": true,
    "tc_star_after_t0": null,
    "latency_budget": null
@@ -820,7 +820,7 @@ AND rule false alarms (of 60): normal 0, herding 0, chatter 0, chatter_strong 0
   {
    "r_c": 0.2,
    "eps": 0.6,
-   "eps_bar": 0.66,
+   "eps_bar": 0.6601623165247686,
    "infeasible": true,
    "tc_star_after_t0": null,
    "latency_budget": null
@@ -828,7 +828,7 @@ AND rule false alarms (of 60): normal 0, herding 0, chatter 0, chatter_strong 0
   {
    "r_c": 0.2,
    "eps": 0.9,
-   "eps_bar": 0.9900000000000001,
+   "eps_bar": 0.9265093376067688,
    "infeasible": true,
    "tc_star_after_t0": null,
    "latency_budget": null
@@ -836,7 +836,7 @@ AND rule false alarms (of 60): normal 0, herding 0, chatter 0, chatter_strong 0
   {
    "r_c": 0.4,
    "eps": 0.3,
-   "eps_bar": 0.33,
+   "eps_bar": 0.3300811582623843,
    "infeasible": true,
    "tc_star_after_t0": null,
    "latency_budget": null
@@ -844,7 +844,7 @@ AND rule false alarms (of 60): normal 0, herding 0, chatter 0, chatter_strong 0
   {
    "r_c": 0.4,
    "eps": 0.6,
-   "eps_bar": 0.66,
+   "eps_bar": 0.6601623165247686,
    "infeasible": true,
    "tc_star_after_t0": null,
    "latency_budget": null
@@ -852,7 +852,7 @@ AND rule false alarms (of 60): normal 0, herding 0, chatter 0, chatter_strong 0
   {
    "r_c": 0.4,
    "eps": 0.9,
-   "eps_bar": 0.9900000000000001,
+   "eps_bar": 0.9265093376067688,
    "infeasible": true,
    "tc_star_after_t0": null,
    "latency_budget": null
@@ -860,7 +860,7 @@ AND rule false alarms (of 60): normal 0, herding 0, chatter 0, chatter_strong 0
   {
    "r_c": 0.8,
    "eps": 0.3,
-   "eps_bar": 0.33,
+   "eps_bar": 0.3300811582623843,
    "infeasible": true,
    "tc_star_after_t0": null,
    "latency_budget": null
@@ -868,7 +868,7 @@ AND rule false alarms (of 60): normal 0, herding 0, chatter 0, chatter_strong 0
   {
    "r_c": 0.8,
    "eps": 0.6,
-   "eps_bar": 0.66,
+   "eps_bar": 0.6601623165247686,
    "infeasible": true,
    "tc_star_after_t0": null,
    "latency_budget": null
@@ -876,10 +876,10 @@ AND rule false alarms (of 60): normal 0, herding 0, chatter 0, chatter_strong 0
   {
    "r_c": 0.8,
    "eps": 0.9,
-   "eps_bar": 0.9900000000000001,
+   "eps_bar": 0.9265093376067688,
    "infeasible": false,
-   "tc_star_after_t0": 6,
-   "latency_budget": -4
+   "tc_star_after_t0": 0,
+   "latency_budget": -10
   }
  ]
 }

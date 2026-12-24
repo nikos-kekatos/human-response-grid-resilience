@@ -1,0 +1,1002 @@
+{
+ "n": 100,
+ "event": {
+  "msg": "outage",
+  "seed_reach": 0.4,
+  "pi_bar": 0.4
+ },
+ "rows": [
+  {
+   "family": "theft",
+   "config": "all 0.00",
+   "k_rumour": 100,
+   "k_no_rumour": 0,
+   "table": {
+    "both": 0,
+    "rumour_only": 100,
+    "no_rumour_only": 0,
+    "neither": 0
+   },
+   "p_rumour": [
+    1.0,
+    0.9630051925239981,
+    0.9999999999999999
+   ],
+   "p_no_rumour": [
+    0.0,
+    0.0,
+    0.03699480747600191
+   ],
+   "dP": [
+    1.0,
+    0.9476814415300565,
+    1.0
+   ],
+   "share_due_to_rumour": 1.0,
+   "vmin_rumour": 73.49,
+   "vmin_no_rumour": 0.0,
+   "dvmin": [
+    73.49,
+    70.33975000000001,
+    76.7305
+   ],
+   "under_rumour": 0.2723876847371921,
+   "under_no_rumour": 0.0,
+   "dunder": [
+    0.2723876847371921,
+    0.24844502989142148,
+    0.2971535156200136
+   ]
+  },
+  {
+   "family": "theft",
+   "config": "all 0.05",
+   "k_rumour": 100,
+   "k_no_rumour": 0,
+   "table": {
+    "both": 0,
+    "rumour_only": 100,
+    "no_rumour_only": 0,
+    "neither": 0
+   },
+   "p_rumour": [
+    1.0,
+    0.9630051925239981,
+    0.9999999999999999
+   ],
+   "p_no_rumour": [
+    0.0,
+    0.0,
+    0.03699480747600191
+   ],
+   "dP": [
+    1.0,
+    0.9476814415300565,
+    1.0
+   ],
+   "share_due_to_rumour": 1.0,
+   "vmin_rumour": 82.25,
+   "vmin_no_rumour": 0.0,
+   "dvmin": [
+    82.25,
+    79.73,
+    84.84025
+   ],
+   "under_rumour": 0.3414226749510139,
+   "under_no_rumour": 0.0,
+   "dunder": [
+    0.3414226749510139,
+    0.3177634528905297,
+    0.36592094737782976
+   ]
+  },
+  {
+   "family": "theft",
+   "config": "all 0.10",
+   "k_rumour": 100,
+   "k_no_rumour": 0,
+   "table": {
+    "both": 0,
+    "rumour_only": 100,
+    "no_rumour_only": 0,
+    "neither": 0
+   },
+   "p_rumour": [
+    1.0,
+    0.9630051925239981,
+    0.9999999999999999
+   ],
+   "p_no_rumour": [
+    0.0,
+    0.0,
+    0.03699480747600191
+   ],
+   "dP": [
+    1.0,
+    0.9476814415300565,
+    1.0
+   ],
+   "share_due_to_rumour": 1.0,
+   "vmin_rumour": 91.35,
+   "vmin_no_rumour": 0.0,
+   "dvmin": [
+    91.35,
+    88.04925,
+    94.67025
+   ],
+   "under_rumour": 0.4118766349795963,
+   "under_no_rumour": 0.0,
+   "dunder": [
+    0.4118766349795963,
+    0.3818620290984713,
+    0.44270690159351794
+   ]
+  },
+  {
+   "family": "theft",
+   "config": "all 0.20",
+   "k_rumour": 100,
+   "k_no_rumour": 9,
+   "table": {
+    "both": 9,
+    "rumour_only": 91,
+    "no_rumour_only": 0,
+    "neither": 0
+   },
+   "p_rumour": [
+    1.0,
+    0.9630051925239981,
+    0.9999999999999999
+   ],
+   "p_no_rumour": [
+    0.09,
+    0.04807199516388488,
+    0.16226374696643667
+   ],
+   "dP": [
+    0.91,
+    0.828817089816787,
+    0.9519280048361152
+   ],
+   "share_due_to_rumour": 0.91,
+   "vmin_rumour": 111.31,
+   "vmin_no_rumour": 0.29,
+   "dvmin": [
+    111.02,
+    107.63875,
+    114.46
+   ],
+   "under_rumour": 0.5847924168625844,
+   "under_no_rumour": 0.00018001253451866429,
+   "dunder": [
+    0.5846124043280658,
+    0.5498478402522893,
+    0.6201670242469312
+   ]
+  },
+  {
+   "family": "theft",
+   "config": "end 0.05",
+   "k_rumour": 100,
+   "k_no_rumour": 0,
+   "table": {
+    "both": 0,
+    "rumour_only": 100,
+    "no_rumour_only": 0,
+    "neither": 0
+   },
+   "p_rumour": [
+    1.0,
+    0.9630051925239981,
+    0.9999999999999999
+   ],
+   "p_no_rumour": [
+    0.0,
+    0.0,
+    0.03699480747600191
+   ],
+   "dP": [
+    1.0,
+    0.9476814415300565,
+    1.0
+   ],
+   "share_due_to_rumour": 1.0,
+   "vmin_rumour": 91.18,
+   "vmin_no_rumour": 0.0,
+   "dvmin": [
+    91.18,
+    88.56949999999999,
+    93.76
+   ],
+   "under_rumour": 0.4150471158638625,
+   "under_no_rumour": 0.0,
+   "dunder": [
+    0.4150471158638625,
+    0.38998792610649347,
+    0.4413391734502907
+   ]
+  },
+  {
+   "family": "theft",
+   "config": "end 0.10",
+   "k_rumour": 100,
+   "k_no_rumour": 11,
+   "table": {
+    "both": 11,
+    "rumour_only": 89,
+    "no_rumour_only": 0,
+    "neither": 0
+   },
+   "p_rumour": [
+    1.0,
+    0.9630051925239981,
+    0.9999999999999999
+   ],
+   "p_no_rumour": [
+    0.11,
+    0.06254131955225126,
+    0.18631463027903022
+   ],
+   "dP": [
+    0.89,
+    0.805191164523904,
+    0.9374586804477487
+   ],
+   "share_due_to_rumour": 0.89,
+   "vmin_rumour": 110.39,
+   "vmin_no_rumour": 0.31,
+   "dvmin": [
+    110.08,
+    106.53975000000001,
+    113.41
+   ],
+   "under_rumour": 0.5827062243043002,
+   "under_no_rumour": 0.00016421280351022527,
+   "dunder": [
+    0.58254201150079,
+    0.5484210634665188,
+    0.6165490738305192
+   ]
+  },
+  {
+   "family": "theft",
+   "config": "end 0.20",
+   "k_rumour": 100,
+   "k_no_rumour": 94,
+   "table": {
+    "both": 94,
+    "rumour_only": 6,
+    "no_rumour_only": 0,
+    "neither": 0
+   },
+   "p_rumour": [
+    1.0,
+    0.9630051925239981,
+    0.9999999999999999
+   ],
+   "p_no_rumour": [
+    0.94,
+    0.8752303146877748,
+    0.9722142547333433
+   ],
+   "dP": [
+    0.06000000000000005,
+    0.010945194035536343,
+    0.12476968531222521
+   ],
+   "share_due_to_rumour": 0.06000000000000005,
+   "vmin_rumour": 159.04,
+   "vmin_no_rumour": 15.17,
+   "dvmin": [
+    143.87,
+    141.32975000000002,
+    146.57025
+   ],
+   "under_rumour": 1.0711227097957297,
+   "under_no_rumour": 0.022047950090030622,
+   "dunder": [
+    1.0490747597056989,
+    1.0111113837773933,
+    1.0867206888698209
+   ]
+  },
+  {
+   "family": "theft",
+   "config": "near 0.05",
+   "k_rumour": 100,
+   "k_no_rumour": 0,
+   "table": {
+    "both": 0,
+    "rumour_only": 100,
+    "no_rumour_only": 0,
+    "neither": 0
+   },
+   "p_rumour": [
+    1.0,
+    0.9630051925239981,
+    0.9999999999999999
+   ],
+   "p_no_rumour": [
+    0.0,
+    0.0,
+    0.03699480747600191
+   ],
+   "dP": [
+    1.0,
+    0.9476814415300565,
+    1.0
+   ],
+   "share_due_to_rumour": 1.0,
+   "vmin_rumour": 75.6,
+   "vmin_no_rumour": 0.0,
+   "dvmin": [
+    75.6,
+    72.91,
+    78.34025
+   ],
+   "under_rumour": 0.28422251622819017,
+   "under_no_rumour": 0.0,
+   "dunder": [
+    0.28422251622819017,
+    0.26270417913565,
+    0.3066511414960656
+   ]
+  },
+  {
+   "family": "theft",
+   "config": "near 0.10",
+   "k_rumour": 100,
+   "k_no_rumour": 0,
+   "table": {
+    "both": 0,
+    "rumour_only": 100,
+    "no_rumour_only": 0,
+    "neither": 0
+   },
+   "p_rumour": [
+    1.0,
+    0.9630051925239981,
+    0.9999999999999999
+   ],
+   "p_no_rumour": [
+    0.0,
+    0.0,
+    0.03699480747600191
+   ],
+   "dP": [
+    1.0,
+    0.9476814415300565,
+    1.0
+   ],
+   "share_due_to_rumour": 1.0,
+   "vmin_rumour": 75.54,
+   "vmin_no_rumour": 0.0,
+   "dvmin": [
+    75.54,
+    72.20975,
+    78.57024999999999
+   ],
+   "under_rumour": 0.288911140897916,
+   "under_no_rumour": 0.0,
+   "dunder": [
+    0.288911140897916,
+    0.2637632965519472,
+    0.31475792125964486
+   ]
+  },
+  {
+   "family": "theft",
+   "config": "near 0.20",
+   "k_rumour": 100,
+   "k_no_rumour": 0,
+   "table": {
+    "both": 0,
+    "rumour_only": 100,
+    "no_rumour_only": 0,
+    "neither": 0
+   },
+   "p_rumour": [
+    1.0,
+    0.9630051925239981,
+    0.9999999999999999
+   ],
+   "p_no_rumour": [
+    0.0,
+    0.0,
+    0.03699480747600191
+   ],
+   "dP": [
+    1.0,
+    0.9476814415300565,
+    1.0
+   ],
+   "share_due_to_rumour": 1.0,
+   "vmin_rumour": 79.09,
+   "vmin_no_rumour": 0.0,
+   "dvmin": [
+    79.09,
+    75.74,
+    82.24024999999999
+   ],
+   "under_rumour": 0.3075751113556447,
+   "under_no_rumour": 0.0,
+   "dunder": [
+    0.3075751113556447,
+    0.28118522030947546,
+    0.3333536964336884
+   ]
+  },
+  {
+   "family": "override",
+   "config": "PV 0.2, override 0.00",
+   "k_rumour": 100,
+   "k_no_rumour": 0,
+   "table": {
+    "both": 0,
+    "rumour_only": 100,
+    "no_rumour_only": 0,
+    "neither": 0
+   },
+   "p_rumour": [
+    1.0,
+    0.9630051925239981,
+    0.9999999999999999
+   ],
+   "p_no_rumour": [
+    0.0,
+    0.0,
+    0.03699480747600191
+   ],
+   "dP": [
+    1.0,
+    0.9476814415300565,
+    1.0
+   ],
+   "share_due_to_rumour": 1.0,
+   "vmin_rumour": 71.74,
+   "vmin_no_rumour": 0.0,
+   "dvmin": [
+    71.74,
+    68.87925,
+    74.62
+   ],
+   "under_rumour": 0.2637186910198318,
+   "under_no_rumour": 0.0,
+   "dunder": [
+    0.2637186910198318,
+    0.24175331473730152,
+    0.28765656887210816
+   ]
+  },
+  {
+   "family": "override",
+   "config": "PV 0.2, override 0.15",
+   "k_rumour": 100,
+   "k_no_rumour": 0,
+   "table": {
+    "both": 0,
+    "rumour_only": 100,
+    "no_rumour_only": 0,
+    "neither": 0
+   },
+   "p_rumour": [
+    1.0,
+    0.9630051925239981,
+    0.9999999999999999
+   ],
+   "p_no_rumour": [
+    0.0,
+    0.0,
+    0.03699480747600191
+   ],
+   "dP": [
+    1.0,
+    0.9476814415300565,
+    1.0
+   ],
+   "share_due_to_rumour": 1.0,
+   "vmin_rumour": 81.1,
+   "vmin_no_rumour": 0.0,
+   "dvmin": [
+    81.1,
+    78.36,
+    83.85024999999999
+   ],
+   "under_rumour": 0.33080790994416065,
+   "under_no_rumour": 0.0,
+   "dunder": [
+    0.33080790994416065,
+    0.3048760846824071,
+    0.3582464150384966
+   ]
+  },
+  {
+   "family": "override",
+   "config": "PV 0.2, override 0.30",
+   "k_rumour": 100,
+   "k_no_rumour": 2,
+   "table": {
+    "both": 2,
+    "rumour_only": 98,
+    "no_rumour_only": 0,
+    "neither": 0
+   },
+   "p_rumour": [
+    1.0,
+    0.9630051925239981,
+    0.9999999999999999
+   ],
+   "p_no_rumour": [
+    0.02,
+    0.005501852234968185,
+    0.07001316294199365
+   ],
+   "dP": [
+    0.98,
+    0.9177912204938173,
+    0.9944981477650318
+   ],
+   "share_due_to_rumour": 0.98,
+   "vmin_rumour": 89.57,
+   "vmin_no_rumour": 0.02,
+   "dvmin": [
+    89.55,
+    86.83975000000001,
+    92.27074999999999
+   ],
+   "under_rumour": 0.4047180662840364,
+   "under_no_rumour": 6.802767129765464e-06,
+   "dunder": [
+    0.4047112635169066,
+    0.3766416424774171,
+    0.4359043515088361
+   ]
+  },
+  {
+   "family": "override",
+   "config": "PV 0.2, override 0.60",
+   "k_rumour": 100,
+   "k_no_rumour": 3,
+   "table": {
+    "both": 3,
+    "rumour_only": 97,
+    "no_rumour_only": 0,
+    "neither": 0
+   },
+   "p_rumour": [
+    1.0,
+    0.9630051925239981,
+    0.9999999999999999
+   ],
+   "p_no_rumour": [
+    0.03,
+    0.010254338223414816,
+    0.08452078080402699
+   ],
+   "dP": [
+    0.97,
+    0.9041127378041308,
+    0.9897456617765852
+   ],
+   "share_due_to_rumour": 0.97,
+   "vmin_rumour": 105.98,
+   "vmin_no_rumour": 0.16,
+   "dvmin": [
+    105.82,
+    103.05,
+    108.68025
+   ],
+   "under_rumour": 0.5968399281243538,
+   "under_no_rumour": 0.00012345705244575455,
+   "dunder": [
+    0.5967164710719081,
+    0.5625823340915195,
+    0.631461242175011
+   ]
+  },
+  {
+   "family": "override",
+   "config": "PV 0.2, override 1.00",
+   "k_rumour": 100,
+   "k_no_rumour": 29,
+   "table": {
+    "both": 29,
+    "rumour_only": 71,
+    "no_rumour_only": 0,
+    "neither": 0
+   },
+   "p_rumour": [
+    1.0,
+    0.9630051925239981,
+    0.9999999999999999
+   ],
+   "p_no_rumour": [
+    0.29,
+    0.21014706973984146,
+    0.38539074940007934
+   ],
+   "dP": [
+    0.71,
+    0.6076867024708167,
+    0.7898529302601585
+   ],
+   "share_due_to_rumour": 0.71,
+   "vmin_rumour": 130.51,
+   "vmin_no_rumour": 2.15,
+   "dvmin": [
+    128.36,
+    125.55,
+    131.24125
+   ],
+   "under_rumour": 0.9471452195984129,
+   "under_no_rumour": 0.0025528995918460274,
+   "dunder": [
+    0.9445923200065668,
+    0.9050926476808588,
+    0.9871709860889559
+   ]
+  },
+  {
+   "family": "override",
+   "config": "PV 0.4, override 0.00",
+   "k_rumour": 100,
+   "k_no_rumour": 0,
+   "table": {
+    "both": 0,
+    "rumour_only": 100,
+    "no_rumour_only": 0,
+    "neither": 0
+   },
+   "p_rumour": [
+    1.0,
+    0.9630051925239981,
+    0.9999999999999999
+   ],
+   "p_no_rumour": [
+    0.0,
+    0.0,
+    0.03699480747600191
+   ],
+   "dP": [
+    1.0,
+    0.9476814415300565,
+    1.0
+   ],
+   "share_due_to_rumour": 1.0,
+   "vmin_rumour": 68.57,
+   "vmin_no_rumour": 0.0,
+   "dvmin": [
+    68.57,
+    66.5195,
+    70.62025
+   ],
+   "under_rumour": 0.27825560851145625,
+   "under_no_rumour": 0.0,
+   "dunder": [
+    0.27825560851145625,
+    0.2567002651712176,
+    0.2998762498655302
+   ]
+  },
+  {
+   "family": "override",
+   "config": "PV 0.4, override 0.15",
+   "k_rumour": 100,
+   "k_no_rumour": 0,
+   "table": {
+    "both": 0,
+    "rumour_only": 100,
+    "no_rumour_only": 0,
+    "neither": 0
+   },
+   "p_rumour": [
+    1.0,
+    0.9630051925239981,
+    0.9999999999999999
+   ],
+   "p_no_rumour": [
+    0.0,
+    0.0,
+    0.03699480747600191
+   ],
+   "dP": [
+    1.0,
+    0.9476814415300565,
+    1.0
+   ],
+   "share_due_to_rumour": 1.0,
+   "vmin_rumour": 78.74,
+   "vmin_no_rumour": 0.0,
+   "dvmin": [
+    78.74,
+    76.31949999999999,
+    81.17025
+   ],
+   "under_rumour": 0.3805925963885779,
+   "under_no_rumour": 0.0,
+   "dunder": [
+    0.3805925963885779,
+    0.35439433270389914,
+    0.40744198238298773
+   ]
+  },
+  {
+   "family": "override",
+   "config": "PV 0.4, override 0.30",
+   "k_rumour": 100,
+   "k_no_rumour": 3,
+   "table": {
+    "both": 3,
+    "rumour_only": 97,
+    "no_rumour_only": 0,
+    "neither": 0
+   },
+   "p_rumour": [
+    1.0,
+    0.9630051925239981,
+    0.9999999999999999
+   ],
+   "p_no_rumour": [
+    0.03,
+    0.010254338223414816,
+    0.08452078080402699
+   ],
+   "dP": [
+    0.97,
+    0.9041127378041308,
+    0.9897456617765852
+   ],
+   "share_due_to_rumour": 0.97,
+   "vmin_rumour": 93.03,
+   "vmin_no_rumour": 0.09,
+   "dvmin": [
+    92.94,
+    90.31975,
+    95.67
+   ],
+   "under_rumour": 0.5128416773603327,
+   "under_no_rumour": 4.856249754974562e-05,
+   "dunder": [
+    0.512793114862783,
+    0.4825702430479321,
+    0.5444251251281542
+   ]
+  },
+  {
+   "family": "override",
+   "config": "PV 0.4, override 0.60",
+   "k_rumour": 100,
+   "k_no_rumour": 22,
+   "table": {
+    "both": 22,
+    "rumour_only": 78,
+    "no_rumour_only": 0,
+    "neither": 0
+   },
+   "p_rumour": [
+    1.0,
+    0.9630051925239981,
+    0.9999999999999999
+   ],
+   "p_no_rumour": [
+    0.22,
+    0.15001174503655804,
+    0.3107053471500031
+   ],
+   "dP": [
+    0.78,
+    0.682040438027781,
+    0.849988254963442
+   ],
+   "share_due_to_rumour": 0.78,
+   "vmin_rumour": 126.59,
+   "vmin_no_rumour": 1.02,
+   "dvmin": [
+    125.57,
+    122.63,
+    128.49075
+   ],
+   "under_rumour": 0.8936853907316273,
+   "under_no_rumour": 0.0009297513930500279,
+   "dunder": [
+    0.8927556393385774,
+    0.8535142559150362,
+    0.9322749089062283
+   ]
+  },
+  {
+   "family": "override",
+   "config": "PV 0.4, override 1.00",
+   "k_rumour": 100,
+   "k_no_rumour": 95,
+   "table": {
+    "both": 95,
+    "rumour_only": 5,
+    "no_rumour_only": 0,
+    "neither": 0
+   },
+   "p_rumour": [
+    1.0,
+    0.9630051925239981,
+    0.9999999999999999
+   ],
+   "p_no_rumour": [
+    0.95,
+    0.8882480347279118,
+    0.9784566385436864
+   ],
+   "dP": [
+    0.050000000000000044,
+    0.003326709378998545,
+    0.1117519652720882
+   ],
+   "share_due_to_rumour": 0.050000000000000044,
+   "vmin_rumour": 168.4,
+   "vmin_no_rumour": 22.48,
+   "dvmin": [
+    145.92,
+    142.57,
+    149.1105
+   ],
+   "under_rumour": 1.765203312137085,
+   "under_no_rumour": 0.038961275110312575,
+   "dunder": [
+    1.7262420370267728,
+    1.6793016614936975,
+    1.774635593296947
+   ]
+  },
+  {
+   "family": "cap_override",
+   "config": "0.00",
+   "k_rumour": 100,
+   "k_no_rumour": 0,
+   "table": {
+    "both": 0,
+    "rumour_only": 100,
+    "no_rumour_only": 0,
+    "neither": 0
+   },
+   "p_rumour": [
+    1.0,
+    0.9630051925239981,
+    0.9999999999999999
+   ],
+   "p_no_rumour": [
+    0.0,
+    0.0,
+    0.03699480747600191
+   ],
+   "dP": [
+    1.0,
+    0.9476814415300565,
+    1.0
+   ],
+   "share_due_to_rumour": 1.0,
+   "vmin_rumour": 72.52,
+   "vmin_no_rumour": 0.0,
+   "dvmin": [
+    72.52,
+    69.94,
+    75.19024999999999
+   ],
+   "under_rumour": 0.25985383561443764,
+   "under_no_rumour": 0.0,
+   "dunder": [
+    0.25985383561443764,
+    0.24127142964269907,
+    0.27899817987273856
+   ]
+  },
+  {
+   "family": "cap_override",
+   "config": "0.25",
+   "k_rumour": 100,
+   "k_no_rumour": 0,
+   "table": {
+    "both": 0,
+    "rumour_only": 100,
+    "no_rumour_only": 0,
+    "neither": 0
+   },
+   "p_rumour": [
+    1.0,
+    0.9630051925239981,
+    0.9999999999999999
+   ],
+   "p_no_rumour": [
+    0.0,
+    0.0,
+    0.03699480747600191
+   ],
+   "dP": [
+    1.0,
+    0.9476814415300565,
+    1.0
+   ],
+   "share_due_to_rumour": 1.0,
+   "vmin_rumour": 73.47,
+   "vmin_no_rumour": 0.0,
+   "dvmin": [
+    73.47,
+    70.9,
+    76.20025
+   ],
+   "under_rumour": 0.2707057540897013,
+   "under_no_rumour": 0.0,
+   "dunder": [
+    0.2707057540897013,
+    0.2516274138754325,
+    0.29000038974949854
+   ]
+  },
+  {
+   "family": "cap_override",
+   "config": "0.50",
+   "k_rumour": 100,
+   "k_no_rumour": 2,
+   "table": {
+    "both": 2,
+    "rumour_only": 98,
+    "no_rumour_only": 0,
+    "neither": 0
+   },
+   "p_rumour": [
+    1.0,
+    0.9630051925239981,
+    0.9999999999999999
+   ],
+   "p_no_rumour": [
+    0.02,
+    0.005501852234968185,
+    0.07001316294199365
+   ],
+   "dP": [
+    0.98,
+    0.9177912204938173,
+    0.9944981477650318
+   ],
+   "share_due_to_rumour": 0.98,
+   "vmin_rumour": 74.28,
+   "vmin_no_rumour": 0.09,
+   "dvmin": [
+    74.19,
+    71.64975000000001,
+    77.02099999999999
+   ],
+   "under_rumour": 0.28138358951841114,
+   "under_no_rumour": 6.0105017734015667e-05,
+   "dunder": [
+    0.2813234845006772,
+    0.26152922112078747,
+    0.3014937007728061
+   ]
+  }
+ ],
+ "matches_e4_hidden": true,
+ "match": [
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true
+ ]
+}

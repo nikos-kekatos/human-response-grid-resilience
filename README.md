@@ -1,7 +1,7 @@
 # Stochastic hybrid automata of human response on a distribution feeder
 
-Code, input data and results for the paper "Stochastic Hybrid Automata of Human Response for Resilience Assessment
-of Cyber-Physical-Social Distribution Grids".
+Code, input data and results for the paper "Modeling Delayed Human Responses in Distribution Grid
+Resilience Using Stochastic Hybrid Automata".
 
 Each customer of the IEEE 33-bus feeder is a stochastic hybrid automaton (exposure, belief, delayed action,
 corrections, theft and inverter overrides). An information source and a delayed, error-prone operator complete the
@@ -12,7 +12,7 @@ Probabilities are estimated by statistical model checking with Wilson intervals.
 
 | Folder | Content |
 |---|---|
-| `code/` | Simulator (`cpss.py`, `grid.py`, `common.py`), one script per experiment (`e1_*` to `e6_*`), mean-field checks (`prop3_eval.py`, `prop4_eval.py`, `acting_share.py`), robustness analyses (`robust*.py`), summary and figures |
+| `code/` | Simulator (`cpss.py`, `grid.py`, `common.py`), one script per experiment (`e1_*` to `e6_*`), mean-field checks (`prop3_eval.py`, `prop3_table.py`, `prop4_eval.py`, `acting_share.py`, `e3_mf_pred.py`, `mf_validation_table.py`, `mf_common_configs.py`), incremental and weighted analyses (`e4_increment.py`, `e6_weighted.py`), robustness analyses (`robust*.py`), summary and figures |
 | `data/` | Input data and their sources (`data/README.md`) |
 | `results/` | Every results file that the paper cites; `RESULTS.md` (calibration, E1) and `RESULTS_E2_E6.md` (E2 to E6 and the robustness analyses) |
 
